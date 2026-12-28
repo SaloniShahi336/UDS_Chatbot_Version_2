@@ -1,5 +1,7 @@
 # Survey Insight Chat: public demo
 
+**Live demo:** https://uds-chatbot-version-2.vercel.app
+
 A chatbot that answers questions about open-ended survey comments. Code does
 all the counting; a language model only writes a two-sentence summary of the
 counted results, and an accuracy checker verifies every number before it is shown.
