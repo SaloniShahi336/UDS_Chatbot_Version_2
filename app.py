@@ -449,6 +449,12 @@ CONNECTIONS = Connections(CONNECTIONS_PATH)
 
 def load_settings() -> dict:
     conn = CONNECTIONS.active()
+    if DEMO_MODE:
+        # The host's environment variables always win in the demo, so changing
+        # LLM_MODEL (or the key) in Vercel takes effect without clearing saved state.
+        env = _legacy_settings()
+        if env.get("api_key"):
+            conn = {**conn, **{name: env[name] for name in ("api_key", "base_url", "model")}}
     return {
         "api_key": conn.get("api_key") or "",
         "base_url": (conn.get("base_url") or DEFAULT_SETTINGS["base_url"]).rstrip("/"),
