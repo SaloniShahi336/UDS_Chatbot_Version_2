@@ -1,0 +1,901 @@
+response_id,cleaned_text,year,college,campus,student_level,degree,word_count
+1001,"Yes, the alumni network answered every message I sent. I would recommend it to a friend.",2023,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,16
+1002,"Yes, for sure. My internship turned into a job offer. Also, networking events put me in front of hiring managers. Looking back it was worth it.",2025,School of Computing,Harbor City,Undergraduate,BS Computer Science,26
+1003,"Yes, for sure. The hands on projects felt like real world work experience. Also, the Harborview name opens doors with regional employers. It took time to see the benefit.",2019,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,29
+1004,Not really. My friends from other schools landed the same roles. It took time to see the benefit.,2024,College of Arts and Design,Harbor City,Graduate,MFA Film,18
+1005,"Yes, for sure. Networking events put me in front of hiring managers. I would recommend it to a friend.",2020,School of Computing,Harbor City,Graduate,MS Data Science,19
+1006,"Definitely, the Harborview name opens doors with regional employers. Also, employers recognize the brand on my resume. It took time to see the benefit.",2019,College of Arts and Design,Harbor City,Graduate,MFA Film,24
+1007,"In some ways yes, but networking events put me in front of hiring managers, there is no real advantage once you are in the job. Also, the co-op cycle let me try three different industries. This mattered most in my first job search.",2019,School of Computing,Harbor City,Undergraduate,BS Computer Science,43
+1008,"No, the tuition left me with a lot of debt. I would recommend it to a friend.",2022,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,17
+1009,No. The pace caused real stress and burnout. I would recommend it to a friend.,2023,College of Engineering,Harbor City,Graduate,MS Civil Engineering,15
+1010,"Not really. A degree is a degree and the school does not matter much. Also, my friends from other schools landed the same roles. I would recommend it to a friend.",2021,College of Engineering,Harbor City,Graduate,MS Civil Engineering,31
+1011,Absolutely. My internship turned into a job offer. I would recommend it to a friend.,2025,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,15
+1012,"Definitely, employers recognize the brand on my resume. Also, the alumni network answered every message I sent. This mattered most in my first job search.",2025,School of Computing,Harbor City,Undergraduate,BS Computer Science,25
+1013,"Yes, co-op",2019,Marlow School of Business,Harbor City,Graduate,MBA,2
+1014,"Not really. My friends from other schools landed the same roles. Also, there is no real advantage once you are in the job.",2021,School of Computing,Lakeside,Undergraduate,BS Computer Science,23
+1015,Co-op,2021,Marlow School of Business,Harbor City,Graduate,MBA,1
+1016,"In some ways yes, but the co-op cycle let me try three different industries, a degree is a degree and the school does not matter much. Also, the hands on projects felt like real world work experience. It took time to see the benefit.",2023,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,44
+1017,Yes. Employers recognize the brand on my resume.,2024,Marlow School of Business,Harbor City,Graduate,MBA,8
+1018,Not sure. I had industry experience that classmates from other schools did not. It took time to see the benefit.,2020,School of Computing,Lakeside,Graduate,MS Data Science,20
+1019,"Yes, employers recognize the brand on my resume. I would recommend it to a friend.",2022,College of Engineering,Lakeside,Graduate,MS Civil Engineering,15
+1020,"Definitely, the school has a strong reputation in the city. Also, the curriculum was updated every year. Looking back it was worth it.",2025,Marlow School of Business,Lakeside,Graduate,MBA,23
+1021,Yes. Employers recognize the brand on my resume.,2025,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,8
+1022,"No. There is no real advantage once you are in the job. Also, my friends from other schools landed the same roles.",2019,School of Computing,Harbor City,Undergraduate,BS Computer Science,22
+1023,"Definitely, networking events put me in front of hiring managers. It took time to see the benefit.",2023,School of Computing,Harbor City,Graduate,MS Data Science,17
+1024,Small classes meant the faculty knew my name. I would recommend it to a friend.,2025,College of Continuing Studies,Harbor City,Graduate,MS Analytics,15
+1025,"Yes, but the co-op cycle let me try three different industries, the tuition left me with a lot of debt.",2020,School of Computing,Harbor City,Undergraduate,BS Computer Science,20
+1026,Absolutely. My internship turned into a job offer. Other students might see it differently.,2025,College of Engineering,Harbor City,Graduate,MS Civil Engineering,14
+1027,"Yes, the alumni network answered every message I sent. I would recommend it to a friend.",2024,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,16
+1028,Not much. My friends from other schools landed the same roles.,2025,College of Engineering,Harbor City,Graduate,MS Civil Engineering,11
+1029,"The co-op cycle let me try three different industries. Also, co-op meant I graduated with a year of experience. Looking back it was worth it.",2024,School of Computing,Lakeside,Graduate,MS Data Science,25
+1030,Yes. The work placement program gave me two co-ops before I graduated.,2024,School of Computing,Lakeside,Graduate,MS Data Science,12
+1031,No. There is no real advantage once you are in the job. I would recommend it to a friend.,2023,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,19
+1032,"Class projects used real world data from local companies. Also, the alumni network answered every message I sent.",2019,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,18
+1033,"Yes, the work placement program gave me two co-ops before I graduated. Also, networking events put me in front of hiring managers. Other students might see it differently.",2024,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,28
+1034,"Yes, co-op",2022,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,2
+1035,"Definitely, the co-op cycle let me try three different industries. This mattered most in my first job search.",2025,College of Engineering,Harbor City,Graduate,MS Civil Engineering,18
+1036,Absolutely. Small classes meant the faculty knew my name. I would recommend it to a friend.,2019,College of Continuing Studies,Lakeside,Undergraduate,BS Project Management,16
+1037,"Yes, for sure. Employers recognize the brand on my resume.",2021,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,10
+1038,"Networking events put me in front of hiring managers. Also, the curriculum was updated every year. I would recommend it to a friend.",2021,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,23
+1039,"Yes, but career services rewrote my resume and it worked, there is no real advantage once you are in the job.",2019,Marlow School of Business,Lakeside,Graduate,MBA,21
+1040,"No, the tuition left me with a lot of debt. Other students might see it differently.",2021,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,16
+1041,No. There is no real advantage once you are in the job.,2019,College of Arts and Design,Harbor City,Graduate,MFA Film,12
+1042,"In some ways yes, but the hands on projects felt like real world work experience, the tuition left me with a lot of debt. Also, the alumni network answered every message I sent. Other students might see it differently.",2025,School of Computing,Harbor City,Graduate,MS Data Science,39
+1043,"Yes, for sure. The professors had worked in the field and it showed. I would recommend it to a friend.",2023,School of Computing,Harbor City,Graduate,MS Data Science,20
+1044,Networking events put me in front of hiring managers. Looking back it was worth it.,2019,College of Arts and Design,Harbor City,Graduate,MFA Film,15
+1045,"Yes, my internship turned into a job offer.",2024,School of Computing,Harbor City,Graduate,MS Data Science,8
+1046,"Yes, but my internship turned into a job offer, there is no real advantage once you are in the job. This mattered most in my first job search.",2021,College of Health Sciences,Harbor City,Graduate,MS Public Health,28
+1047,No. The tuition left me with a lot of debt.,2019,School of Law,Harbor City,Graduate,JD,10
+1048,Absolutely. The co-op cycle let me try three different industries.,2019,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,10
+1049,No. The pace caused real stress and burnout. This mattered most in my first job search.,2020,School of Computing,Harbor City,Graduate,MS Data Science,16
+1050,"Not sure. The alumni network answered every message I sent. Also, my internship turned into a job offer. I would recommend it to a friend.",2023,School of Computing,Harbor City,Graduate,MS Data Science,25
+1051,"In some ways yes, but employers recognize the brand on my resume, the tuition left me with a lot of debt. Also, small classes meant the faculty knew my name. I would recommend it to a friend.",2019,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,37
+1052,"Career services rewrote my resume and it worked. Also, the co-op cycle let me try three different industries. I would recommend it to a friend.",2020,School of Computing,Lakeside,Graduate,MS Data Science,25
+1053,"Hard to say, the work placement program gave me two co-ops before I graduated. Looking back it was worth it.",2019,College of Engineering,Harbor City,Graduate,MS Civil Engineering,20
+1054,No. A degree is a degree and the school does not matter much.,2024,School of Law,Harbor City,Graduate,JD,13
+1055,"Yes. Co-op meant I graduated with a year of experience. Also, the curriculum was updated every year. Other students might see it differently.",2019,College of Arts and Design,Harbor City,Graduate,MFA Film,23
+1056,"Absolutely. Class projects used real world data from local companies. Also, the alumni network answered every message I sent.",2023,School of Law,Lakeside,Graduate,JD,19
+1057,"Yes, for sure. My internship turned into a job offer. Also, the Harborview name opens doors with regional employers. This mattered most in my first job search.",2022,School of Computing,Lakeside,Graduate,MS Data Science,27
+1058,"Hard to say, my internship turned into a job offer. Also, small classes meant the faculty knew my name. It took time to see the benefit.",2020,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,26
+1059,"Yes, for sure. The hands on projects felt like real world work experience.",2021,College of Engineering,Harbor City,Graduate,MS Civil Engineering,13
+1060,Co-op,2019,Marlow School of Business,Harbor City,Graduate,MBA,1
+1061,Yes. Co-op meant I graduated with a year of experience. It took time to see the benefit.,2021,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,17
+1062,"Yes, for sure. The hands on projects felt like real world work experience. Also, the curriculum was updated every year. Looking back it was worth it.",2021,College of Health Sciences,Lakeside,Undergraduate,BS Nursing,26
+1063,The alumni network answered every message I sent. I would recommend it to a friend.,2020,College of Engineering,Harbor City,Graduate,MS Civil Engineering,15
+1064,"No, my friends from other schools landed the same roles. Looking back it was worth it.",2019,College of Health Sciences,Harbor City,Graduate,MS Public Health,16
+1065,Not sure,2024,Marlow School of Business,Harbor City,Graduate,MBA,2
+1066,"Definitely, small classes meant the faculty knew my name. Also, the professors had worked in the field and it showed. It took time to see the benefit.",2020,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,27
+1067,"The Harborview name opens doors with regional employers. Also, co-op meant I graduated with a year of experience. Looking back it was worth it.",2022,School of Computing,Harbor City,Undergraduate,BS Computer Science,24
+1068,Absolutely. Career services rewrote my resume and it worked. Looking back it was worth it.,2025,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,15
+1069,No. A degree is a degree and the school does not matter much.,2022,School of Law,Harbor City,Graduate,JD,13
+1070,"The co-op cycle let me try three different industries. Also, co-op meant I graduated with a year of experience. Other students might see it differently.",2022,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,25
+1071,"In some ways yes, but co-op meant I graduated with a year of experience, a degree is a degree and the school does not matter much. Also, the professors had worked in the field and it showed. I would recommend it to a friend.",2021,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,44
+1072,"Yes, the curriculum was updated every year. Also, small classes meant the faculty knew my name.",2025,College of Engineering,Harbor City,Graduate,MS Civil Engineering,16
+1073,"Yes, the alumni network answered every message I sent. Other students might see it differently.",2022,Marlow School of Business,Harbor City,Graduate,MBA,15
+1074,"Definitely, the curriculum was updated every year. This mattered most in my first job search.",2020,Marlow School of Business,Harbor City,Graduate,MBA,15
+1075,The professors had worked in the field and it showed. This mattered most in my first job search.,2022,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,18
+1076,Career services rewrote my resume and it worked. This mattered most in my first job search.,2020,Marlow School of Business,Harbor City,Graduate,MBA,16
+1077,Yes. The hands on projects felt like real world work experience. It took time to see the benefit.,2020,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,18
+1078,"Yes, but the hands on projects felt like real world work experience, a degree is a degree and the school does not matter much.",2022,School of Computing,Harbor City,Graduate,MS Data Science,24
+1079,The alumni network answered every message I sent. I would recommend it to a friend.,2025,College of Arts and Design,Harbor City,Graduate,MFA Film,15
+1080,"Definitely, the curriculum was updated every year. This mattered most in my first job search.",2019,College of Engineering,Lakeside,Graduate,MS Civil Engineering,15
+1081,"Yes, the hands on projects felt like real world work experience. Also, I had industry experience that classmates from other schools did not.",2022,School of Computing,Harbor City,Graduate,MS Data Science,23
+1082,"Yes, co-op",2020,College of Health Sciences,Harbor City,Graduate,MS Public Health,2
+1083,Yes. The co-op cycle let me try three different industries. I would recommend it to a friend.,2022,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,17
+1084,Co-op meant I graduated with a year of experience. Other students might see it differently.,2025,College of Engineering,Harbor City,Graduate,MS Civil Engineering,15
+1085,"My internship turned into a job offer. Also, the co-op cycle let me try three different industries.",2023,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,17
+1086,"No, a degree is a degree and the school does not matter much.",2025,College of Arts and Design,Harbor City,Graduate,MFA Film,13
+1087,"Yes, the connections I made through clubs helped more than my grades. It took time to see the benefit.",2024,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,19
+1088,"Yes, small classes meant the faculty knew my name. Other students might see it differently.",2021,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,15
+1089,The work placement program gave me two co-ops before I graduated. Looking back it was worth it.,2020,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,17
+1090,"Yes, for sure. The Harborview name opens doors with regional employers. Also, recruiters come to campus every term. This mattered most in my first job search.",2025,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,26
+1091,"Definitely, the connections I made through clubs helped more than my grades. It took time to see the benefit.",2019,Marlow School of Business,Harbor City,Graduate,MBA,19
+1092,Not much. My friends from other schools landed the same roles. Looking back it was worth it.,2019,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,17
+1093,The network,2019,College of Health Sciences,Harbor City,Graduate,MS Public Health,2
+1094,"Definitely, the alumni network answered every message I sent. Looking back it was worth it.",2024,School of Computing,Lakeside,Undergraduate,BS Computer Science,15
+1095,Yes. Small classes meant the faculty knew my name.,2025,College of Health Sciences,Harbor City,Graduate,MS Public Health,9
+1096,"Yes, co-op meant I graduated with a year of experience. Also, the Harborview name opens doors with regional employers. Looking back it was worth it.",2021,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,25
+1097,"Yes. The professors had worked in the field and it showed. Also, the hands on projects felt like real world work experience. This mattered most in my first job search.",2023,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,30
+1098,"Yes, career services rewrote my resume and it worked. Also, the work placement program gave me two co-ops before I graduated. Other students might see it differently.",2024,School of Computing,Harbor City,Graduate,MS Data Science,27
+1099,"Yes, the co-op cycle let me try three different industries. Also, class projects used real world data from local companies. Looking back it was worth it.",2021,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,26
+1100,"Yes, small classes meant the faculty knew my name. Also, the professors had worked in the field and it showed. It took time to see the benefit.",2023,School of Computing,Harbor City,Undergraduate,BS Computer Science,27
+1101,"Yes, but co-op meant I graduated with a year of experience, my friends from other schools landed the same roles.",2022,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,20
+1102,"Yes, co-op",2020,College of Continuing Studies,Lakeside,Graduate,MS Analytics,2
+1103,"The co-op cycle let me try three different industries. Also, recruiters come to campus every term. It took time to see the benefit.",2025,School of Computing,Harbor City,Undergraduate,BS Computer Science,23
+1104,"Yes, but the alumni network answered every message I sent, the tuition left me with a lot of debt.",2020,Marlow School of Business,Harbor City,Graduate,MBA,19
+1105,"In some ways yes, but the alumni network answered every message I sent, my friends from other schools landed the same roles.",2023,Marlow School of Business,Lakeside,Undergraduate,BS Business Administration,22
+1106,The school has a strong reputation in the city. I would recommend it to a friend.,2019,School of Law,Harbor City,Graduate,JD,16
+1107,"Yes, the alumni network answered every message I sent. Looking back it was worth it.",2022,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,15
+1108,Small classes meant the faculty knew my name.,2019,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,8
+1109,"Yes, but the co-op cycle let me try three different industries, the pace caused real stress and burnout. Other students might see it differently.",2019,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,24
+1110,"Yes, small classes meant the faculty knew my name.",2020,School of Computing,Harbor City,Graduate,MS Data Science,9
+1111,Yes. The alumni network answered every message I sent.,2019,Marlow School of Business,Harbor City,Graduate,MBA,9
+1112,No comment,2019,Marlow School of Business,Harbor City,Graduate,MBA,2
+1113,Yes. Employers recognize the brand on my resume. Other students might see it differently.,2019,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,14
+1114,"Yes, but the hands on projects felt like real world work experience, the pace caused real stress and burnout. Looking back it was worth it.",2022,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,25
+1115,"The curriculum was updated every year. Also, the Harborview name opens doors with regional employers. It took time to see the benefit.",2020,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,22
+1116,"Yes, the curriculum was updated every year. Also, recruiters come to campus every term. This mattered most in my first job search.",2025,College of Arts and Design,Harbor City,Graduate,MFA Film,22
+1117,Networking events put me in front of hiring managers. This mattered most in my first job search.,2021,School of Computing,Lakeside,Graduate,MS Data Science,17
+1118,Class projects used real world data from local companies.,2020,Marlow School of Business,Lakeside,Undergraduate,BS Business Administration,9
+1119,"Absolutely. Recruiters come to campus every term. Also, my internship turned into a job offer.",2024,College of Engineering,Harbor City,Graduate,MS Civil Engineering,15
+1120,"Yes, co-op meant I graduated with a year of experience. This mattered most in my first job search.",2020,School of Computing,Harbor City,Undergraduate,BS Computer Science,18
+1121,Not really. There is no real advantage once you are in the job. It took time to see the benefit.,2019,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,20
+1122,I had industry experience that classmates from other schools did not. I would recommend it to a friend.,2025,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,18
+1123,"Absolutely. My internship turned into a job offer. Also, co-op meant I graduated with a year of experience. Looking back it was worth it.",2020,College of Engineering,Lakeside,Graduate,MS Civil Engineering,24
+1124,"Yes, but my internship turned into a job offer, the pace caused real stress and burnout. Also, the professors had worked in the field and it showed.",2020,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,27
+1125,"The curriculum was updated every year. Also, my internship turned into a job offer. Looking back it was worth it.",2020,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,20
+1126,No comment,2021,College of Engineering,Harbor City,Graduate,MS Civil Engineering,2
+1127,"Yes, for sure. The Harborview name opens doors with regional employers. This mattered most in my first job search.",2023,College of Engineering,Harbor City,Graduate,MS Civil Engineering,19
+1128,"In some ways yes, but the hands on projects felt like real world work experience, a degree is a degree and the school does not matter much. Also, the connections I made through clubs helped more than my grades. I would recommend it to a friend.",2022,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,46
+1129,No comment,2022,Marlow School of Business,Harbor City,Graduate,MBA,2
+1130,Absolutely. The school has a strong reputation in the city. It took time to see the benefit.,2024,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,17
+1131,Yes,2024,School of Computing,Harbor City,Undergraduate,BS Computer Science,1
+1132,"Yes, for sure. Class projects used real world data from local companies. Also, the alumni network answered every message I sent. It took time to see the benefit.",2022,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,28
+1133,"Yes, for sure. I had industry experience that classmates from other schools did not. Also, networking events put me in front of hiring managers. I would recommend it to a friend.",2025,Marlow School of Business,Lakeside,Undergraduate,BS Business Administration,31
+1134,"Yes. The hands on projects felt like real world work experience. Also, career services rewrote my resume and it worked. I would recommend it to a friend.",2023,School of Computing,Harbor City,Graduate,MS Data Science,27
+1135,Not much. My friends from other schools landed the same roles. It took time to see the benefit.,2021,College of Engineering,Harbor City,Graduate,MS Civil Engineering,18
+1136,"No. My friends from other schools landed the same roles. Also, the pace caused real stress and burnout. I would recommend it to a friend.",2023,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,25
+1137,"The career fair was where I found my first role. Also, the alumni network answered every message I sent. This mattered most in my first job search.",2024,Marlow School of Business,Harbor City,Graduate,MBA,27
+1138,Absolutely. Networking events put me in front of hiring managers. It took time to see the benefit.,2021,Marlow School of Business,Harbor City,Graduate,MBA,17
+1139,"Definitely, the curriculum was updated every year. Looking back it was worth it.",2023,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,13
+1140,Absolutely. My internship turned into a job offer. This mattered most in my first job search.,2019,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,16
+1141,"No. My friends from other schools landed the same roles. Also, there is no real advantage once you are in the job. Other students might see it differently.",2022,College of Health Sciences,Harbor City,Graduate,MS Public Health,28
+1142,"Yes, for sure. My internship turned into a job offer. I would recommend it to a friend.",2025,School of Computing,Harbor City,Undergraduate,BS Computer Science,17
+1143,"Yes, the co-op cycle let me try three different industries. Looking back it was worth it.",2019,School of Computing,Harbor City,Undergraduate,BS Computer Science,16
+1144,The curriculum was updated every year.,2024,College of Continuing Studies,Harbor City,Graduate,MS Analytics,6
+1145,"Yes, for sure. Small classes meant the faculty knew my name. Also, co-op meant I graduated with a year of experience.",2025,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,21
+1146,Co-op meant I graduated with a year of experience. I would recommend it to a friend.,2023,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,16
+1147,"Yes, class projects used real world data from local companies. Other students might see it differently.",2020,College of Health Sciences,Harbor City,Graduate,MS Public Health,16
+1148,Yes. The school has a strong reputation in the city.,2025,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,10
+1149,"In some ways yes, but the alumni network answered every message I sent, a degree is a degree and the school does not matter much. Also, the work placement program gave me two co-ops before I graduated.",2024,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,37
+1150,"Yes, for sure. Co-op meant I graduated with a year of experience. Also, the work placement program gave me two co-ops before I graduated. I would recommend it to a friend.",2025,College of Arts and Design,Lakeside,Undergraduate,BFA Graphic Design,31
+1151,Co-op,2024,College of Health Sciences,Harbor City,Graduate,MS Public Health,1
+1152,"Yes, career services rewrote my resume and it worked. Looking back it was worth it.",2023,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,15
+1153,Absolutely. My internship turned into a job offer. Looking back it was worth it.,2021,College of Health Sciences,Lakeside,Undergraduate,BS Nursing,14
+1154,"Yes. The professors had worked in the field and it showed. Also, the school has a strong reputation in the city.",2023,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,21
+1155,"Definitely, I had industry experience that classmates from other schools did not.",2023,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,12
+1156,"Yes, but I had industry experience that classmates from other schools did not, there is no real advantage once you are in the job. Looking back it was worth it.",2025,College of Health Sciences,Lakeside,Undergraduate,BS Nursing,30
+1157,Class projects used real world data from local companies.,2024,School of Computing,Harbor City,Undergraduate,BS Computer Science,9
+1158,"Yes, for sure. Co-op meant I graduated with a year of experience. Also, my internship turned into a job offer. It took time to see the benefit.",2021,School of Computing,Lakeside,Graduate,MS Data Science,27
+1159,Co-op meant I graduated with a year of experience. Looking back it was worth it.,2023,School of Computing,Lakeside,Undergraduate,BS Computer Science,15
+1160,"Yes. Small classes meant the faculty knew my name. Also, the Harborview name opens doors with regional employers.",2021,College of Arts and Design,Harbor City,Graduate,MFA Film,18
+1161,"Yes, co-op",2020,College of Continuing Studies,Harbor City,Graduate,MS Analytics,2
+1162,"Yes, for sure. Small classes meant the faculty knew my name.",2024,College of Engineering,Harbor City,Graduate,MS Civil Engineering,11
+1163,"Yes, for sure. My internship turned into a job offer. Also, career services rewrote my resume and it worked. I would recommend it to a friend.",2022,School of Computing,Lakeside,Graduate,MS Data Science,26
+1164,"Yes. My internship turned into a job offer. Also, recruiters come to campus every term. It took time to see the benefit.",2023,School of Computing,Lakeside,Graduate,MS Data Science,22
+1165,"Yes, I had industry experience that classmates from other schools did not. Also, the professors had worked in the field and it showed.",2020,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,23
+1166,"No, my friends from other schools landed the same roles.",2023,School of Computing,Lakeside,Graduate,MS Data Science,10
+1167,"In some ways yes, but the hands on projects felt like real world work experience, my friends from other schools landed the same roles. I would recommend it to a friend.",2019,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,31
+1168,No. The tuition left me with a lot of debt.,2021,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,10
+1169,"Definitely, the Harborview name opens doors with regional employers. I would recommend it to a friend.",2019,School of Law,Harbor City,Graduate,JD,16
+1170,"Absolutely. Class projects used real world data from local companies. Also, employers recognize the brand on my resume.",2022,School of Computing,Harbor City,Graduate,MS Data Science,18
+1171,"Yes, the co-op cycle let me try three different industries. It took time to see the benefit.",2022,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,17
+1172,Absolutely. The work placement program gave me two co-ops before I graduated. It took time to see the benefit.,2022,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,19
+1173,Not much. There is no real advantage once you are in the job. I would recommend it to a friend.,2020,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,20
+1174,"Not really. A degree is a degree and the school does not matter much. Also, there is no real advantage once you are in the job. Other students might see it differently.",2019,School of Computing,Harbor City,Graduate,MS Data Science,32
+1175,n/a,2024,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,1
+1176,"Yes, for sure. Small classes meant the faculty knew my name. Also, the co-op cycle let me try three different industries. Looking back it was worth it.",2024,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,27
+1177,Absolutely. Co-op meant I graduated with a year of experience.,2019,School of Computing,Harbor City,Graduate,MS Data Science,10
+1178,"Yes, class projects used real world data from local companies. It took time to see the benefit.",2021,School of Computing,Harbor City,Graduate,MS Data Science,17
+1179,"Yes, but the Harborview name opens doors with regional employers, the pace caused real stress and burnout. Also, the professors had worked in the field and it showed. I would recommend it to a friend.",2019,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,35
+1180,"Definitely, the curriculum was updated every year. Also, co-op meant I graduated with a year of experience. This mattered most in my first job search.",2024,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,25
+1181,No comment,2022,College of Engineering,Harbor City,Graduate,MS Civil Engineering,2
+1182,"Absolutely. The hands on projects felt like real world work experience. Also, I had industry experience that classmates from other schools did not. Other students might see it differently.",2021,College of Health Sciences,Harbor City,Graduate,MS Public Health,29
+1183,"In some ways yes, but recruiters come to campus every term, a degree is a degree and the school does not matter much. Looking back it was worth it.",2021,School of Computing,Lakeside,Undergraduate,BS Computer Science,29
+1184,"Definitely, the professors had worked in the field and it showed. I would recommend it to a friend.",2025,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,18
+1185,"Absolutely. The career fair was where I found my first role. Also, the work placement program gave me two co-ops before I graduated.",2025,College of Arts and Design,Harbor City,Graduate,MFA Film,23
+1186,Recruiters come to campus every term. It took time to see the benefit.,2021,College of Arts and Design,Harbor City,Graduate,MFA Film,13
+1187,Recruiters come to campus every term.,2021,Marlow School of Business,Lakeside,Undergraduate,BS Business Administration,6
+1188,"In some ways yes, but the professors had worked in the field and it showed, the pace caused real stress and burnout.",2025,College of Continuing Studies,Lakeside,Undergraduate,BS Project Management,22
+1189,Co-op meant I graduated with a year of experience.,2022,School of Computing,Lakeside,Undergraduate,BS Computer Science,9
+1190,"In some ways yes, but the co-op cycle let me try three different industries, there is no real advantage once you are in the job. Also, networking events put me in front of hiring managers. It took time to see the benefit.",2022,College of Engineering,Harbor City,Graduate,MS Civil Engineering,42
+1191,Class projects used real world data from local companies. Looking back it was worth it.,2021,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,15
+1192,"Definitely, class projects used real world data from local companies.",2024,College of Continuing Studies,Harbor City,Graduate,MS Analytics,10
+1193,"Yes, for sure. I had industry experience that classmates from other schools did not. It took time to see the benefit.",2020,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,21
+1194,"The Harborview name opens doors with regional employers. Also, the connections I made through clubs helped more than my grades.",2021,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,20
+1195,"Yes, for sure. I had industry experience that classmates from other schools did not. This mattered most in my first job search.",2020,School of Computing,Harbor City,Graduate,MS Data Science,22
+1196,"Not really. A degree is a degree and the school does not matter much. Also, the tuition left me with a lot of debt.",2024,School of Computing,Harbor City,Graduate,MS Data Science,24
+1197,"Definitely, the work placement program gave me two co-ops before I graduated. Also, the curriculum was updated every year. I would recommend it to a friend.",2022,College of Engineering,Harbor City,Graduate,MS Civil Engineering,26
+1198,"Definitely, co-op meant I graduated with a year of experience. This mattered most in my first job search.",2019,School of Computing,Harbor City,Undergraduate,BS Computer Science,18
+1199,Not really. A degree is a degree and the school does not matter much. Other students might see it differently.,2025,School of Computing,Lakeside,Graduate,MS Data Science,20
+1200,n/a,2019,School of Computing,Lakeside,Undergraduate,BS Computer Science,1
+1201,"Yes, for sure. The school has a strong reputation in the city. Also, the career fair was where I found my first role. It took time to see the benefit.",2019,School of Computing,Harbor City,Graduate,MS Data Science,30
+1202,"Employers recognize the brand on my resume. Also, co-op meant I graduated with a year of experience. This mattered most in my first job search.",2020,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,25
+1203,"Definitely, the curriculum was updated every year.",2022,Marlow School of Business,Lakeside,Undergraduate,BS Business Administration,7
+1204,"The hands on projects felt like real world work experience. Also, the professors had worked in the field and it showed. Other students might see it differently.",2023,College of Engineering,Harbor City,Graduate,MS Civil Engineering,27
+1205,Co-op meant I graduated with a year of experience. This mattered most in my first job search.,2025,College of Engineering,Harbor City,Graduate,MS Civil Engineering,17
+1206,I had industry experience that classmates from other schools did not.,2024,Marlow School of Business,Harbor City,Graduate,MBA,11
+1207,Not much. There is no real advantage once you are in the job. I would recommend it to a friend.,2025,College of Continuing Studies,Lakeside,Graduate,MS Analytics,20
+1208,"Yes. The work placement program gave me two co-ops before I graduated. Also, the professors had worked in the field and it showed. Looking back it was worth it.",2025,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,29
+1209,"Yes, networking events put me in front of hiring managers. Also, the Harborview name opens doors with regional employers. This mattered most in my first job search.",2023,Marlow School of Business,Harbor City,Graduate,MBA,27
+1210,"Definitely, employers recognize the brand on my resume. Also, the alumni network answered every message I sent. I would recommend it to a friend.",2024,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,24
+1211,"Yes, the work placement program gave me two co-ops before I graduated. I would recommend it to a friend.",2021,College of Health Sciences,Harbor City,Graduate,MS Public Health,19
+1212,Absolutely. The co-op cycle let me try three different industries. Other students might see it differently.,2020,School of Computing,Harbor City,Graduate,MS Data Science,16
+1213,"Yes, but the co-op cycle let me try three different industries, the tuition left me with a lot of debt.",2019,College of Engineering,Lakeside,Graduate,MS Civil Engineering,20
+1214,Small classes meant the faculty knew my name.,2025,School of Computing,Harbor City,Undergraduate,BS Computer Science,8
+1215,Absolutely. The co-op cycle let me try three different industries. I would recommend it to a friend.,2023,College of Arts and Design,Harbor City,Graduate,MFA Film,17
+1216,Career services rewrote my resume and it worked. It took time to see the benefit.,2020,College of Engineering,Harbor City,Graduate,MS Civil Engineering,15
+1217,Class projects used real world data from local companies. I would recommend it to a friend.,2025,College of Health Sciences,Harbor City,Graduate,MS Public Health,16
+1218,Absolutely. The Harborview name opens doors with regional employers. Other students might see it differently.,2023,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,15
+1219,"Definitely, career services rewrote my resume and it worked.",2020,College of Arts and Design,Harbor City,Graduate,MFA Film,9
+1220,The professors had worked in the field and it showed. I would recommend it to a friend.,2024,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,17
+1221,"Yes, but networking events put me in front of hiring managers, there is no real advantage once you are in the job. This mattered most in my first job search.",2019,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,30
+1222,"In some ways yes, but the professors had worked in the field and it showed, there is no real advantage once you are in the job. I would recommend it to a friend.",2025,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,33
+1223,No. A degree is a degree and the school does not matter much.,2024,College of Health Sciences,Lakeside,Undergraduate,BS Nursing,13
+1224,Yes. The work placement program gave me two co-ops before I graduated. This mattered most in my first job search.,2021,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,20
+1225,"Yes, for sure. The hands on projects felt like real world work experience. Also, the connections I made through clubs helped more than my grades. Looking back it was worth it.",2024,College of Health Sciences,Lakeside,Undergraduate,BS Nursing,31
+1226,"No, the pace caused real stress and burnout. Looking back it was worth it.",2024,College of Engineering,Lakeside,Graduate,MS Civil Engineering,14
+1227,"Yes. Employers recognize the brand on my resume. Also, the career fair was where I found my first role. Looking back it was worth it.",2023,School of Law,Harbor City,Graduate,JD,25
+1228,Absolutely. The hands on projects felt like real world work experience. I would recommend it to a friend.,2023,School of Computing,Harbor City,Undergraduate,BS Computer Science,18
+1229,The school has a strong reputation in the city. This mattered most in my first job search.,2025,School of Law,Harbor City,Graduate,JD,17
+1230,"Yes, but class projects used real world data from local companies, a degree is a degree and the school does not matter much. Other students might see it differently.",2019,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,29
+1231,"Co-op meant I graduated with a year of experience. Also, employers recognize the brand on my resume.",2021,College of Engineering,Harbor City,Graduate,MS Civil Engineering,17
+1232,"Small classes meant the faculty knew my name. Also, the hands on projects felt like real world work experience. I would recommend it to a friend.",2020,School of Computing,Harbor City,Undergraduate,BS Computer Science,26
+1233,"Definitely, the curriculum was updated every year. This mattered most in my first job search.",2024,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,15
+1234,"Yes, the hands on projects felt like real world work experience. I would recommend it to a friend.",2022,College of Health Sciences,Harbor City,Graduate,MS Public Health,18
+1235,Yes. The professors had worked in the field and it showed. This mattered most in my first job search.,2021,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,19
+1236,"I had industry experience that classmates from other schools did not. Also, employers recognize the brand on my resume.",2024,College of Engineering,Harbor City,Graduate,MS Civil Engineering,19
+1237,"Not really. A degree is a degree and the school does not matter much. Also, the tuition left me with a lot of debt. It took time to see the benefit.",2020,School of Computing,Harbor City,Graduate,MS Data Science,31
+1238,"Small classes meant the faculty knew my name. Also, the Harborview name opens doors with regional employers.",2021,Marlow School of Business,Harbor City,Graduate,MBA,17
+1239,Yes. Networking events put me in front of hiring managers. Looking back it was worth it.,2021,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,16
+1240,"No, my friends from other schools landed the same roles. Other students might see it differently.",2020,School of Computing,Harbor City,Graduate,MS Data Science,16
+1241,"Definitely, I had industry experience that classmates from other schools did not. Also, co-op meant I graduated with a year of experience. I would recommend it to a friend.",2020,School of Computing,Harbor City,Graduate,MS Data Science,29
+1242,Not sure. The professors had worked in the field and it showed. Looking back it was worth it.,2024,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,18
+1243,Not really. There is no real advantage once you are in the job.,2024,School of Computing,Harbor City,Graduate,MS Data Science,13
+1244,Yes,2020,College of Arts and Design,Harbor City,Graduate,MFA Film,1
+1245,No. The pace caused real stress and burnout.,2025,College of Arts and Design,Harbor City,Graduate,MFA Film,8
+1246,"Yes, the Harborview name opens doors with regional employers. Other students might see it differently.",2020,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,15
+1247,Not much. My friends from other schools landed the same roles.,2021,College of Engineering,Harbor City,Graduate,MS Civil Engineering,11
+1248,"Small classes meant the faculty knew my name. Also, the curriculum was updated every year. Looking back it was worth it.",2020,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,21
+1249,"Yes, but the connections I made through clubs helped more than my grades, there is no real advantage once you are in the job. This mattered most in my first job search.",2021,Marlow School of Business,Harbor City,Graduate,MBA,32
+1250,Absolutely. The Harborview name opens doors with regional employers. I would recommend it to a friend.,2023,Marlow School of Business,Harbor City,Graduate,MBA,16
+1251,Not sure. Employers recognize the brand on my resume. This mattered most in my first job search.,2019,College of Continuing Studies,Harbor City,Graduate,MS Analytics,17
+1252,The alumni network answered every message I sent.,2019,College of Engineering,Lakeside,Graduate,MS Civil Engineering,8
+1253,"Yes, the connections I made through clubs helped more than my grades.",2020,College of Engineering,Harbor City,Graduate,MS Civil Engineering,12
+1254,"Yes, but the alumni network answered every message I sent, the pace caused real stress and burnout. Looking back it was worth it.",2020,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,23
+1255,"Yes, for sure. The work placement program gave me two co-ops before I graduated. This mattered most in my first job search.",2021,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,22
+1256,Not sure. Small classes meant the faculty knew my name.,2025,School of Computing,Harbor City,Undergraduate,BS Computer Science,10
+1257,Absolutely. Co-op meant I graduated with a year of experience. Looking back it was worth it.,2022,College of Continuing Studies,Lakeside,Undergraduate,BS Project Management,16
+1258,"Definitely, co-op meant I graduated with a year of experience. Also, the co-op cycle let me try three different industries. This mattered most in my first job search.",2024,School of Computing,Harbor City,Undergraduate,BS Computer Science,28
+1259,"Definitely, the co-op cycle let me try three different industries. I would recommend it to a friend.",2021,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,17
+1260,Not sure,2020,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,2
+1261,"Definitely, the curriculum was updated every year. It took time to see the benefit.",2024,College of Engineering,Harbor City,Graduate,MS Civil Engineering,14
+1262,"Yes, but class projects used real world data from local companies, the pace caused real stress and burnout. I would recommend it to a friend.",2021,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,25
+1263,"Absolutely. The connections I made through clubs helped more than my grades. Also, networking events put me in front of hiring managers. This mattered most in my first job search.",2022,Marlow School of Business,Harbor City,Graduate,MBA,30
+1264,Not really. The tuition left me with a lot of debt. This mattered most in my first job search.,2025,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,19
+1265,"Yes, career services rewrote my resume and it worked. Also, small classes meant the faculty knew my name. I would recommend it to a friend.",2021,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,25
+1266,"No, a degree is a degree and the school does not matter much. It took time to see the benefit.",2020,College of Arts and Design,Harbor City,Graduate,MFA Film,20
+1267,Yes. The co-op cycle let me try three different industries.,2024,School of Computing,Harbor City,Undergraduate,BS Computer Science,10
+1268,"In some ways yes, but the Harborview name opens doors with regional employers, the tuition left me with a lot of debt.",2021,Marlow School of Business,Harbor City,Graduate,MBA,22
+1269,I had industry experience that classmates from other schools did not. This mattered most in my first job search.,2019,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,19
+1270,"Yes, the curriculum was updated every year. Also, the work placement program gave me two co-ops before I graduated. This mattered most in my first job search.",2024,School of Computing,Harbor City,Graduate,MS Data Science,27
+1271,Yes. My internship turned into a job offer. Other students might see it differently.,2025,School of Computing,Harbor City,Graduate,MS Data Science,14
+1272,"Yes, for sure. The curriculum was updated every year. Also, the career fair was where I found my first role. Other students might see it differently.",2025,College of Continuing Studies,Harbor City,Graduate,MS Analytics,26
+1273,"Yes. The Harborview name opens doors with regional employers. Also, the alumni network answered every message I sent. This mattered most in my first job search.",2025,Marlow School of Business,Lakeside,Graduate,MBA,26
+1274,Not much. My friends from other schools landed the same roles. Looking back it was worth it.,2022,College of Health Sciences,Harbor City,Graduate,MS Public Health,17
+1275,Yes,2022,College of Health Sciences,Lakeside,Graduate,MS Public Health,1
+1276,"In some ways yes, but the work placement program gave me two co-ops before I graduated, a degree is a degree and the school does not matter much.",2022,College of Engineering,Harbor City,Graduate,MS Civil Engineering,28
+1277,Yes,2024,School of Law,Harbor City,Graduate,JD,1
+1278,"Definitely, small classes meant the faculty knew my name. I would recommend it to a friend.",2024,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,16
+1279,"Definitely, the co-op cycle let me try three different industries. Also, the alumni network answered every message I sent. Other students might see it differently.",2024,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,25
+1280,"Absolutely. My internship turned into a job offer. Also, the hands on projects felt like real world work experience. It took time to see the benefit.",2023,School of Computing,Harbor City,Undergraduate,BS Computer Science,26
+1281,"The career fair was where I found my first role. Also, class projects used real world data from local companies.",2019,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,20
+1282,"Hard to say, the Harborview name opens doors with regional employers. Also, the alumni network answered every message I sent. Looking back it was worth it.",2025,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,26
+1283,"Definitely, the Harborview name opens doors with regional employers. Also, co-op meant I graduated with a year of experience. It took time to see the benefit.",2023,School of Law,Harbor City,Graduate,JD,26
+1284,Co-op,2025,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,1
+1285,"The alumni network answered every message I sent. Also, the co-op cycle let me try three different industries. It took time to see the benefit.",2023,School of Computing,Harbor City,Undergraduate,BS Computer Science,25
+1286,Yes,2021,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,1
+1287,"Yes, the connections I made through clubs helped more than my grades. Other students might see it differently.",2020,College of Engineering,Harbor City,Graduate,MS Civil Engineering,18
+1288,"Yes. The co-op cycle let me try three different industries. Also, class projects used real world data from local companies.",2022,School of Computing,Lakeside,Graduate,MS Data Science,20
+1289,"Yes, for sure. The connections I made through clubs helped more than my grades. Also, the Harborview name opens doors with regional employers.",2023,Marlow School of Business,Lakeside,Undergraduate,BS Business Administration,23
+1290,Yes. Small classes meant the faculty knew my name. I would recommend it to a friend.,2022,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,16
+1291,"Definitely, the co-op cycle let me try three different industries. Also, small classes meant the faculty knew my name. Looking back it was worth it.",2024,School of Computing,Harbor City,Graduate,MS Data Science,25
+1292,"Yes. The work placement program gave me two co-ops before I graduated. Also, class projects used real world data from local companies. Looking back it was worth it.",2022,School of Computing,Harbor City,Undergraduate,BS Computer Science,28
+1293,Yes. The alumni network answered every message I sent. Other students might see it differently.,2025,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,15
+1294,"In some ways yes, but small classes meant the faculty knew my name, there is no real advantage once you are in the job. This mattered most in my first job search.",2020,College of Health Sciences,Harbor City,Graduate,MS Public Health,32
+1295,Career services rewrote my resume and it worked. This mattered most in my first job search.,2020,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,16
+1296,"In some ways yes, but the connections I made through clubs helped more than my grades, my friends from other schools landed the same roles. This mattered most in my first job search.",2021,Marlow School of Business,Harbor City,Graduate,MBA,33
+1297,The Harborview name opens doors with regional employers. It took time to see the benefit.,2020,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,15
+1298,Career services rewrote my resume and it worked. Other students might see it differently.,2020,College of Health Sciences,Lakeside,Undergraduate,BS Nursing,14
+1299,Yes. Co-op meant I graduated with a year of experience. This mattered most in my first job search.,2024,School of Computing,Harbor City,Graduate,MS Data Science,18
+1300,Class projects used real world data from local companies. Looking back it was worth it.,2025,College of Arts and Design,Lakeside,Undergraduate,BFA Graphic Design,15
+1301,"The career fair was where I found my first role. Also, I had industry experience that classmates from other schools did not.",2025,School of Computing,Harbor City,Graduate,MS Data Science,22
+1302,"Networking events put me in front of hiring managers. Also, my internship turned into a job offer.",2025,College of Arts and Design,Harbor City,Graduate,MFA Film,17
+1303,Not really. The tuition left me with a lot of debt. It took time to see the benefit.,2021,School of Law,Harbor City,Graduate,JD,18
+1304,"Yes, the hands on projects felt like real world work experience. Also, networking events put me in front of hiring managers.",2020,College of Arts and Design,Harbor City,Graduate,MFA Film,21
+1305,Not much. My friends from other schools landed the same roles. Looking back it was worth it.,2021,Marlow School of Business,Harbor City,Graduate,MBA,17
+1306,"Yes, co-op meant I graduated with a year of experience. Also, the co-op cycle let me try three different industries. Looking back it was worth it.",2020,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,26
+1307,"Definitely, the curriculum was updated every year. This mattered most in my first job search.",2019,College of Arts and Design,Harbor City,Graduate,MFA Film,15
+1308,"Yes, but the work placement program gave me two co-ops before I graduated, my friends from other schools landed the same roles. I would recommend it to a friend.",2020,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,29
+1309,"In some ways yes, but co-op meant I graduated with a year of experience, a degree is a degree and the school does not matter much. Also, the curriculum was updated every year. Other students might see it differently.",2021,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,39
+1310,"Recruiters come to campus every term. Also, small classes meant the faculty knew my name.",2023,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,15
+1311,Absolutely. Co-op meant I graduated with a year of experience. Other students might see it differently.,2019,School of Law,Harbor City,Graduate,JD,16
+1312,"Yes, for sure. The connections I made through clubs helped more than my grades. Looking back it was worth it.",2023,College of Arts and Design,Lakeside,Undergraduate,BFA Graphic Design,20
+1313,"Absolutely. The professors had worked in the field and it showed. Also, I had industry experience that classmates from other schools did not.",2024,School of Computing,Lakeside,Undergraduate,BS Computer Science,23
+1314,The alumni network answered every message I sent. I would recommend it to a friend.,2025,Marlow School of Business,Harbor City,Graduate,MBA,15
+1315,Absolutely. Small classes meant the faculty knew my name. This mattered most in my first job search.,2021,College of Engineering,Harbor City,Graduate,MS Civil Engineering,17
+1316,"Yes, but the professors had worked in the field and it showed, a degree is a degree and the school does not matter much. Also, the work placement program gave me two co-ops before I graduated. Looking back it was worth it.",2023,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,42
+1317,Absolutely. Employers recognize the brand on my resume. It took time to see the benefit.,2022,School of Computing,Harbor City,Undergraduate,BS Computer Science,15
+1318,"I had industry experience that classmates from other schools did not. Also, class projects used real world data from local companies. It took time to see the benefit.",2022,College of Health Sciences,Harbor City,Graduate,MS Public Health,28
+1319,"Yes, for sure. The professors had worked in the field and it showed. Also, my internship turned into a job offer. Other students might see it differently.",2025,College of Engineering,Harbor City,Graduate,MS Civil Engineering,27
+1320,Absolutely. Networking events put me in front of hiring managers. It took time to see the benefit.,2022,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,17
+1321,Not sure,2024,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,2
+1322,"No. A degree is a degree and the school does not matter much. Also, there is no real advantage once you are in the job. It took time to see the benefit.",2021,School of Computing,Harbor City,Graduate,MS Data Science,32
+1323,Yes. Co-op meant I graduated with a year of experience. It took time to see the benefit.,2022,Marlow School of Business,Lakeside,Undergraduate,BS Business Administration,17
+1324,Not really. My friends from other schools landed the same roles. It took time to see the benefit.,2025,College of Health Sciences,Harbor City,Graduate,MS Public Health,18
+1325,Absolutely. I had industry experience that classmates from other schools did not. It took time to see the benefit.,2020,School of Computing,Harbor City,Graduate,MS Data Science,19
+1326,Not really. The pace caused real stress and burnout.,2024,College of Health Sciences,Harbor City,Graduate,MS Public Health,9
+1327,"In some ways yes, but the alumni network answered every message I sent, a degree is a degree and the school does not matter much. Also, the co-op cycle let me try three different industries.",2021,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,35
+1328,"Yes, for sure. The professors had worked in the field and it showed. Looking back it was worth it.",2024,School of Computing,Harbor City,Undergraduate,BS Computer Science,19
+1329,"Yes, for sure. Co-op meant I graduated with a year of experience. Also, I had industry experience that classmates from other schools did not.",2019,School of Computing,Harbor City,Graduate,MS Data Science,24
+1330,Absolutely. My internship turned into a job offer. This mattered most in my first job search.,2021,School of Computing,Harbor City,Undergraduate,BS Computer Science,16
+1331,Yes. Small classes meant the faculty knew my name.,2022,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,9
+1332,"In some ways yes, but recruiters come to campus every term, there is no real advantage once you are in the job. Also, networking events put me in front of hiring managers. It took time to see the benefit.",2025,College of Arts and Design,Harbor City,Graduate,MFA Film,39
+1333,"Yes, for sure. I had industry experience that classmates from other schools did not. Also, my internship turned into a job offer. Other students might see it differently.",2020,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,28
+1334,"Definitely, the curriculum was updated every year. Other students might see it differently.",2019,College of Health Sciences,Lakeside,Undergraduate,BS Nursing,13
+1335,The Harborview name opens doors with regional employers.,2021,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,8
+1336,Yes,2020,Marlow School of Business,Harbor City,Graduate,MBA,1
+1337,Absolutely. Class projects used real world data from local companies.,2022,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,10
+1338,"Definitely, recruiters come to campus every term. This mattered most in my first job search.",2025,Marlow School of Business,Lakeside,Undergraduate,BS Business Administration,15
+1339,Absolutely. The Harborview name opens doors with regional employers. Looking back it was worth it.,2025,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,15
+1340,"In some ways yes, but the Harborview name opens doors with regional employers, my friends from other schools landed the same roles. I would recommend it to a friend.",2021,Marlow School of Business,Lakeside,Graduate,MBA,29
+1341,"Yes, for sure. The hands on projects felt like real world work experience. Also, career services rewrote my resume and it worked. Looking back it was worth it.",2023,School of Computing,Harbor City,Undergraduate,BS Computer Science,28
+1342,"The co-op cycle let me try three different industries. Also, the professors had worked in the field and it showed.",2025,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,20
+1343,"Yes, but co-op meant I graduated with a year of experience, the tuition left me with a lot of debt. I would recommend it to a friend.",2023,College of Engineering,Harbor City,Graduate,MS Civil Engineering,27
+1344,"Yes, co-op",2021,College of Continuing Studies,Harbor City,Graduate,MS Analytics,2
+1345,"Absolutely. The connections I made through clubs helped more than my grades. Also, the Harborview name opens doors with regional employers.",2025,Marlow School of Business,Harbor City,Graduate,MBA,21
+1346,"Definitely, the career fair was where I found my first role. Other students might see it differently.",2024,College of Arts and Design,Lakeside,Undergraduate,BFA Graphic Design,17
+1347,"The professors had worked in the field and it showed. Also, the school has a strong reputation in the city.",2023,School of Law,Lakeside,Graduate,JD,20
+1348,"Yes, for sure. The school has a strong reputation in the city. Also, the connections I made through clubs helped more than my grades. It took time to see the benefit.",2021,College of Arts and Design,Lakeside,Undergraduate,BFA Graphic Design,31
+1349,"Class projects used real world data from local companies. Also, the hands on projects felt like real world work experience. It took time to see the benefit.",2023,College of Health Sciences,Harbor City,Graduate,MS Public Health,27
+1350,"Yes. The connections I made through clubs helped more than my grades. Also, the Harborview name opens doors with regional employers. Other students might see it differently.",2019,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,27
+1351,Yes,2023,School of Computing,Harbor City,Graduate,MS Data Science,1
+1352,No,2020,Marlow School of Business,Harbor City,Graduate,MBA,1
+1353,"Yes, for sure. Employers recognize the brand on my resume. Also, the professors had worked in the field and it showed.",2022,Marlow School of Business,Harbor City,Graduate,MBA,21
+1354,"Definitely, the hands on projects felt like real world work experience. Also, the school has a strong reputation in the city. It took time to see the benefit.",2020,School of Law,Harbor City,Graduate,JD,28
+1355,Not much. A degree is a degree and the school does not matter much. It took time to see the benefit.,2025,Marlow School of Business,Harbor City,Graduate,MBA,21
+1356,"The curriculum was updated every year. Also, I had industry experience that classmates from other schools did not. Looking back it was worth it.",2023,School of Computing,Harbor City,Graduate,MS Data Science,24
+1357,"Yes, but small classes meant the faculty knew my name, my friends from other schools landed the same roles. I would recommend it to a friend.",2024,College of Engineering,Harbor City,Graduate,MS Civil Engineering,26
+1358,Class projects used real world data from local companies.,2023,School of Law,Harbor City,Graduate,JD,9
+1359,"Yes, but the hands on projects felt like real world work experience, there is no real advantage once you are in the job.",2020,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,23
+1360,"No, a degree is a degree and the school does not matter much.",2021,School of Computing,Lakeside,Undergraduate,BS Computer Science,13
+1361,"No, a degree is a degree and the school does not matter much.",2023,School of Law,Harbor City,Graduate,JD,13
+1362,Absolutely. The Harborview name opens doors with regional employers. Looking back it was worth it.,2021,School of Computing,Harbor City,Graduate,MS Data Science,15
+1363,"No, my friends from other schools landed the same roles.",2024,College of Engineering,Harbor City,Graduate,MS Civil Engineering,10
+1364,"Definitely, the professors had worked in the field and it showed. Also, the Harborview name opens doors with regional employers. I would recommend it to a friend.",2025,College of Arts and Design,Harbor City,Graduate,MFA Film,27
+1365,"In some ways yes, but the school has a strong reputation in the city, there is no real advantage once you are in the job. This mattered most in my first job search.",2021,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,33
+1366,"Yes, for sure. Employers recognize the brand on my resume. Looking back it was worth it.",2024,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,16
+1367,Class projects used real world data from local companies. I would recommend it to a friend.,2023,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,16
+1368,"Employers recognize the brand on my resume. Also, the alumni network answered every message I sent. This mattered most in my first job search.",2023,Marlow School of Business,Harbor City,Graduate,MBA,24
+1369,"Not really. There is no real advantage once you are in the job. Also, the tuition left me with a lot of debt.",2020,College of Engineering,Harbor City,Graduate,MS Civil Engineering,23
+1370,"Yes, recruiters come to campus every term. It took time to see the benefit.",2025,School of Computing,Harbor City,Graduate,MS Data Science,14
+1371,"It depends, recruiters come to campus every term. Also, the alumni network answered every message I sent. It took time to see the benefit.",2020,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,24
+1372,"Yes, for sure. The curriculum was updated every year. Also, the work placement program gave me two co-ops before I graduated.",2024,School of Law,Harbor City,Graduate,JD,21
+1373,"The curriculum was updated every year. Also, small classes meant the faculty knew my name. Looking back it was worth it.",2023,College of Health Sciences,Lakeside,Undergraduate,BS Nursing,21
+1374,Yes. The professors had worked in the field and it showed. This mattered most in my first job search.,2024,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,19
+1375,"Yes, but I had industry experience that classmates from other schools did not, the tuition left me with a lot of debt. I would recommend it to a friend.",2021,College of Health Sciences,Harbor City,Graduate,MS Public Health,29
+1376,"Absolutely. The connections I made through clubs helped more than my grades. Also, the work placement program gave me two co-ops before I graduated.",2022,School of Computing,Harbor City,Graduate,MS Data Science,24
+1377,Yes. Career services rewrote my resume and it worked.,2023,College of Arts and Design,Harbor City,Graduate,MFA Film,9
+1378,"Yes, for sure. Networking events put me in front of hiring managers. I would recommend it to a friend.",2023,College of Continuing Studies,Lakeside,Graduate,MS Analytics,19
+1379,"In some ways yes, but recruiters come to campus every term, there is no real advantage once you are in the job. Also, the connections I made through clubs helped more than my grades. Other students might see it differently.",2021,College of Health Sciences,Harbor City,Graduate,MS Public Health,40
+1380,"Definitely, employers recognize the brand on my resume. Looking back it was worth it.",2022,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,14
+1381,Small classes meant the faculty knew my name. This mattered most in my first job search.,2025,College of Engineering,Harbor City,Graduate,MS Civil Engineering,16
+1382,No comment,2022,Marlow School of Business,Harbor City,Graduate,MBA,2
+1383,"Yes, the co-op cycle let me try three different industries. Also, the Harborview name opens doors with regional employers. Looking back it was worth it.",2024,College of Arts and Design,Lakeside,Graduate,MFA Film,25
+1384,"The hands on projects felt like real world work experience. Also, the alumni network answered every message I sent. It took time to see the benefit.",2020,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,26
+1385,"I had industry experience that classmates from other schools did not. Also, the hands on projects felt like real world work experience. I would recommend it to a friend.",2022,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,29
+1386,The school has a strong reputation in the city. Looking back it was worth it.,2020,College of Arts and Design,Lakeside,Graduate,MFA Film,15
+1387,"Yes, the school has a strong reputation in the city. Also, the work placement program gave me two co-ops before I graduated. It took time to see the benefit.",2023,School of Computing,Harbor City,Undergraduate,BS Computer Science,29
+1388,"No, a degree is a degree and the school does not matter much. Looking back it was worth it.",2019,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,19
+1389,Co-op,2020,College of Continuing Studies,Harbor City,Graduate,MS Analytics,1
+1390,"Definitely, the co-op cycle let me try three different industries.",2021,School of Computing,Lakeside,Graduate,MS Data Science,10
+1391,The professors had worked in the field and it showed.,2023,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,10
+1392,"Yes, for sure. Co-op meant I graduated with a year of experience. This mattered most in my first job search.",2023,School of Computing,Harbor City,Graduate,MS Data Science,20
+1393,"Yes, the hands on projects felt like real world work experience. Also, the school has a strong reputation in the city. Other students might see it differently.",2025,College of Continuing Studies,Lakeside,Graduate,MS Analytics,27
+1394,"Yes, small classes meant the faculty knew my name. This mattered most in my first job search.",2023,Marlow School of Business,Lakeside,Undergraduate,BS Business Administration,17
+1395,"Absolutely. Networking events put me in front of hiring managers. Also, the curriculum was updated every year.",2024,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,17
+1396,"Absolutely. My internship turned into a job offer. Also, the work placement program gave me two co-ops before I graduated. Other students might see it differently.",2021,School of Computing,Harbor City,Undergraduate,BS Computer Science,26
+1397,"Absolutely. The professors had worked in the field and it showed. Also, the Harborview name opens doors with regional employers. This mattered most in my first job search.",2021,College of Health Sciences,Harbor City,Graduate,MS Public Health,28
+1398,Not much. My friends from other schools landed the same roles. This mattered most in my first job search.,2024,Marlow School of Business,Harbor City,Graduate,MBA,19
+1399,"Yes, for sure. Class projects used real world data from local companies. Other students might see it differently.",2024,School of Computing,Harbor City,Undergraduate,BS Computer Science,18
+1400,Absolutely. Small classes meant the faculty knew my name. I would recommend it to a friend.,2019,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,16
+1401,Career services rewrote my resume and it worked. Looking back it was worth it.,2019,School of Computing,Harbor City,Graduate,MS Data Science,14
+1402,The curriculum was updated every year.,2020,College of Health Sciences,Harbor City,Graduate,MS Public Health,6
+1403,Yes. Networking events put me in front of hiring managers.,2020,Marlow School of Business,Harbor City,Graduate,MBA,10
+1404,"Networking events put me in front of hiring managers. Also, the Harborview name opens doors with regional employers. Other students might see it differently.",2020,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,24
+1405,"Yes, class projects used real world data from local companies. Other students might see it differently.",2022,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,16
+1406,"Yes, for sure. I had industry experience that classmates from other schools did not. This mattered most in my first job search.",2022,College of Arts and Design,Harbor City,Graduate,MFA Film,22
+1407,"No, the pace caused real stress and burnout. This mattered most in my first job search.",2022,College of Health Sciences,Harbor City,Graduate,MS Public Health,16
+1408,"Definitely, the school has a strong reputation in the city. Also, the alumni network answered every message I sent. Looking back it was worth it.",2019,Marlow School of Business,Harbor City,Graduate,MBA,25
+1409,Absolutely. The Harborview name opens doors with regional employers.,2024,School of Law,Harbor City,Graduate,JD,9
+1410,The professors had worked in the field and it showed. Looking back it was worth it.,2025,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,16
+1411,"Yes, but the professors had worked in the field and it showed, there is no real advantage once you are in the job. Looking back it was worth it.",2025,College of Engineering,Harbor City,Graduate,MS Civil Engineering,29
+1412,"Co-op meant I graduated with a year of experience. Also, the hands on projects felt like real world work experience. This mattered most in my first job search.",2025,College of Health Sciences,Lakeside,Undergraduate,BS Nursing,28
+1413,"Yes, the work placement program gave me two co-ops before I graduated. Also, co-op meant I graduated with a year of experience.",2025,School of Computing,Lakeside,Graduate,MS Data Science,22
+1414,Absolutely. The alumni network answered every message I sent. I would recommend it to a friend.,2022,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,16
+1415,"Yes, for sure. The professors had worked in the field and it showed. Also, the career fair was where I found my first role. Looking back it was worth it.",2023,School of Computing,Harbor City,Undergraduate,BS Computer Science,30
+1416,"Definitely, co-op meant I graduated with a year of experience.",2021,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,10
+1417,The alumni network answered every message I sent. It took time to see the benefit.,2025,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,15
+1418,"Not really. The pace caused real stress and burnout. Also, the tuition left me with a lot of debt.",2019,College of Arts and Design,Lakeside,Undergraduate,BFA Graphic Design,19
+1419,"Definitely, the hands on projects felt like real world work experience.",2022,College of Health Sciences,Harbor City,Graduate,MS Public Health,11
+1420,No. There is no real advantage once you are in the job.,2025,School of Law,Lakeside,Graduate,JD,12
+1421,"Hard to say, the alumni network answered every message I sent. Also, the professors had worked in the field and it showed. It took time to see the benefit.",2021,College of Engineering,Harbor City,Graduate,MS Civil Engineering,29
+1422,"No. A degree is a degree and the school does not matter much. Also, there is no real advantage once you are in the job.",2023,College of Arts and Design,Harbor City,Graduate,MFA Film,25
+1423,"Yes. The connections I made through clubs helped more than my grades. Also, recruiters come to campus every term. This mattered most in my first job search.",2023,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,27
+1424,"My internship turned into a job offer. Also, career services rewrote my resume and it worked.",2023,College of Engineering,Harbor City,Graduate,MS Civil Engineering,16
+1425,My internship turned into a job offer.,2021,College of Arts and Design,Lakeside,Graduate,MFA Film,7
+1426,The Harborview name opens doors with regional employers. This mattered most in my first job search.,2024,School of Law,Harbor City,Graduate,JD,16
+1427,Not much. The pace caused real stress and burnout. It took time to see the benefit.,2019,College of Health Sciences,Lakeside,Graduate,MS Public Health,16
+1428,The co-op cycle let me try three different industries. It took time to see the benefit.,2024,College of Engineering,Lakeside,Graduate,MS Civil Engineering,16
+1429,Absolutely. Networking events put me in front of hiring managers.,2021,School of Computing,Lakeside,Undergraduate,BS Computer Science,10
+1430,Yes. My internship turned into a job offer.,2022,College of Engineering,Harbor City,Graduate,MS Civil Engineering,8
+1431,Yes. Co-op meant I graduated with a year of experience. It took time to see the benefit.,2025,School of Computing,Harbor City,Graduate,MS Data Science,17
+1432,"Yes, the career fair was where I found my first role.",2024,College of Health Sciences,Lakeside,Graduate,MS Public Health,11
+1433,"The work placement program gave me two co-ops before I graduated. Also, the professors had worked in the field and it showed. Looking back it was worth it.",2019,School of Computing,Harbor City,Undergraduate,BS Computer Science,28
+1434,"Definitely, I had industry experience that classmates from other schools did not. Other students might see it differently.",2021,College of Health Sciences,Harbor City,Graduate,MS Public Health,18
+1435,The hands on projects felt like real world work experience. This mattered most in my first job search.,2022,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,18
+1436,"Yes, for sure. Career services rewrote my resume and it worked. This mattered most in my first job search.",2023,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,19
+1437,"Yes, co-op",2023,Marlow School of Business,Harbor City,Graduate,MBA,2
+1438,Not much. There is no real advantage once you are in the job.,2025,School of Computing,Harbor City,Graduate,MS Data Science,13
+1439,"Definitely, my internship turned into a job offer. Also, the alumni network answered every message I sent. This mattered most in my first job search.",2025,Marlow School of Business,Lakeside,Undergraduate,BS Business Administration,25
+1440,"The connections I made through clubs helped more than my grades. Also, the professors had worked in the field and it showed. I would recommend it to a friend.",2023,College of Arts and Design,Harbor City,Graduate,MFA Film,29
+1441,"It depends, the Harborview name opens doors with regional employers.",2019,Marlow School of Business,Harbor City,Graduate,MBA,10
+1442,"Networking events put me in front of hiring managers. Also, my internship turned into a job offer. This mattered most in my first job search.",2024,College of Engineering,Harbor City,Graduate,MS Civil Engineering,25
+1443,"No, there is no real advantage once you are in the job. This mattered most in my first job search.",2022,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,20
+1444,The curriculum was updated every year.,2020,School of Computing,Harbor City,Undergraduate,BS Computer Science,6
+1445,"Absolutely. The connections I made through clubs helped more than my grades. Also, networking events put me in front of hiring managers.",2024,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,22
+1446,Absolutely. I had industry experience that classmates from other schools did not.,2019,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,12
+1447,No. The pace caused real stress and burnout. Looking back it was worth it.,2021,College of Health Sciences,Lakeside,Graduate,MS Public Health,14
+1448,"It depends, small classes meant the faculty knew my name. I would recommend it to a friend.",2020,School of Law,Harbor City,Graduate,JD,17
+1449,"In some ways yes, but co-op meant I graduated with a year of experience, a degree is a degree and the school does not matter much. It took time to see the benefit.",2022,College of Health Sciences,Harbor City,Graduate,MS Public Health,33
+1450,Not really. My friends from other schools landed the same roles. Other students might see it differently.,2020,College of Health Sciences,Harbor City,Graduate,MS Public Health,17
+1451,My internship turned into a job offer.,2021,School of Computing,Harbor City,Graduate,MS Data Science,7
+1452,Absolutely. Recruiters come to campus every term.,2024,College of Engineering,Harbor City,Graduate,MS Civil Engineering,7
+1453,"Yes, for sure. I had industry experience that classmates from other schools did not. It took time to see the benefit.",2020,School of Computing,Harbor City,Graduate,MS Data Science,21
+1454,"Yes, for sure. The alumni network answered every message I sent. This mattered most in my first job search.",2022,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,19
+1455,Yes,2019,College of Health Sciences,Harbor City,Graduate,MS Public Health,1
+1456,Absolutely. The co-op cycle let me try three different industries.,2021,School of Computing,Harbor City,Graduate,MS Data Science,10
+1457,Not much. My friends from other schools landed the same roles. I would recommend it to a friend.,2019,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,18
+1458,"Yes, for sure. Small classes meant the faculty knew my name. I would recommend it to a friend.",2024,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,18
+1459,Co-op meant I graduated with a year of experience. Other students might see it differently.,2025,College of Arts and Design,Lakeside,Graduate,MFA Film,15
+1460,"In some ways yes, but I had industry experience that classmates from other schools did not, there is no real advantage once you are in the job. Also, the hands on projects felt like real world work experience. This mattered most in my first job search.",2019,College of Health Sciences,Lakeside,Graduate,MS Public Health,46
+1461,"Yes, for sure. My internship turned into a job offer. Looking back it was worth it.",2020,College of Engineering,Harbor City,Graduate,MS Civil Engineering,16
+1462,Class projects used real world data from local companies. I would recommend it to a friend.,2024,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,16
+1463,"The alumni network answered every message I sent. Also, the professors had worked in the field and it showed.",2024,College of Arts and Design,Lakeside,Graduate,MFA Film,19
+1464,Absolutely. The co-op cycle let me try three different industries. This mattered most in my first job search.,2022,Marlow School of Business,Harbor City,Graduate,MBA,18
+1465,"Yes. Small classes meant the faculty knew my name. Also, the connections I made through clubs helped more than my grades. Other students might see it differently.",2020,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,27
+1466,"In some ways yes, but I had industry experience that classmates from other schools did not, the pace caused real stress and burnout. Other students might see it differently.",2022,School of Computing,Lakeside,Undergraduate,BS Computer Science,29
+1467,The curriculum was updated every year.,2019,School of Computing,Harbor City,Undergraduate,BS Computer Science,6
+1468,Absolutely. The Harborview name opens doors with regional employers. It took time to see the benefit.,2024,College of Arts and Design,Lakeside,Undergraduate,BFA Graphic Design,16
+1469,"Yes, for sure. Class projects used real world data from local companies.",2020,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,12
+1470,Not much. My friends from other schools landed the same roles. This mattered most in my first job search.,2023,School of Computing,Harbor City,Undergraduate,BS Computer Science,19
+1471,The network,2025,Marlow School of Business,Harbor City,Graduate,MBA,2
+1472,Yes. Employers recognize the brand on my resume. Other students might see it differently.,2019,Marlow School of Business,Harbor City,Graduate,MBA,14
+1473,No. A degree is a degree and the school does not matter much. I would recommend it to a friend.,2019,College of Engineering,Harbor City,Graduate,MS Civil Engineering,20
+1474,"In some ways yes, but the alumni network answered every message I sent, there is no real advantage once you are in the job.",2021,School of Computing,Harbor City,Graduate,MS Data Science,24
+1475,Not much. The tuition left me with a lot of debt.,2022,College of Arts and Design,Harbor City,Graduate,MFA Film,11
+1476,"Yes, but the co-op cycle let me try three different industries, there is no real advantage once you are in the job. Other students might see it differently.",2024,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,28
+1477,Employers recognize the brand on my resume. It took time to see the benefit.,2021,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,14
+1478,"Yes, the alumni network answered every message I sent. Looking back it was worth it.",2024,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,15
+1479,Yes. The alumni network answered every message I sent. Looking back it was worth it.,2024,College of Health Sciences,Harbor City,Graduate,MS Public Health,15
+1480,"Yes, for sure. The professors had worked in the field and it showed. This mattered most in my first job search.",2024,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,21
+1481,Co-op,2021,College of Continuing Studies,Harbor City,Graduate,MS Analytics,1
+1482,Class projects used real world data from local companies. Looking back it was worth it.,2023,School of Computing,Harbor City,Graduate,MS Data Science,15
+1483,"Yes, co-op",2019,College of Engineering,Harbor City,Graduate,MS Civil Engineering,2
+1484,Absolutely. The curriculum was updated every year. This mattered most in my first job search.,2020,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,15
+1485,"No, a degree is a degree and the school does not matter much. Other students might see it differently.",2019,College of Continuing Studies,Harbor City,Graduate,MS Analytics,19
+1486,Not really. The tuition left me with a lot of debt. Looking back it was worth it.,2025,College of Arts and Design,Harbor City,Graduate,MFA Film,17
+1487,"Yes, my internship turned into a job offer.",2023,School of Computing,Harbor City,Undergraduate,BS Computer Science,8
+1488,"The school has a strong reputation in the city. Also, employers recognize the brand on my resume. This mattered most in my first job search.",2021,School of Law,Harbor City,Graduate,JD,25
+1489,"Small classes meant the faculty knew my name. Also, employers recognize the brand on my resume. I would recommend it to a friend.",2022,College of Engineering,Harbor City,Graduate,MS Civil Engineering,23
+1490,Not much. A degree is a degree and the school does not matter much.,2023,Marlow School of Business,Lakeside,Graduate,MBA,14
+1491,"Absolutely. The co-op cycle let me try three different industries. Also, the curriculum was updated every year. Looking back it was worth it.",2024,College of Arts and Design,Lakeside,Undergraduate,BFA Graphic Design,23
+1492,"Yes, small classes meant the faculty knew my name. I would recommend it to a friend.",2022,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,16
+1493,"The alumni network answered every message I sent. Also, small classes meant the faculty knew my name. This mattered most in my first job search.",2024,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,25
+1494,The career fair was where I found my first role. It took time to see the benefit.,2022,School of Computing,Harbor City,Undergraduate,BS Computer Science,17
+1495,"Yes, for sure. The hands on projects felt like real world work experience.",2021,College of Health Sciences,Harbor City,Graduate,MS Public Health,13
+1496,Networking events put me in front of hiring managers. Other students might see it differently.,2020,College of Continuing Studies,Lakeside,Graduate,MS Analytics,15
+1497,Yes. The co-op cycle let me try three different industries. Other students might see it differently.,2021,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,16
+1498,I had industry experience that classmates from other schools did not. I would recommend it to a friend.,2019,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,18
+1499,Yes. Networking events put me in front of hiring managers. It took time to see the benefit.,2025,College of Health Sciences,Lakeside,Undergraduate,BS Nursing,17
+1500,"Definitely, the work placement program gave me two co-ops before I graduated. Also, I had industry experience that classmates from other schools did not. This mattered most in my first job search.",2020,Marlow School of Business,Lakeside,Undergraduate,BS Business Administration,32
+1501,"In some ways yes, but small classes meant the faculty knew my name, a degree is a degree and the school does not matter much. Also, the professors had worked in the field and it showed. Other students might see it differently.",2023,College of Health Sciences,Harbor City,Graduate,MS Public Health,42
+1502,Not really. The tuition left me with a lot of debt.,2020,College of Engineering,Harbor City,Graduate,MS Civil Engineering,11
+1503,The career fair was where I found my first role. Looking back it was worth it.,2021,College of Engineering,Harbor City,Graduate,MS Civil Engineering,16
+1504,The curriculum was updated every year. I would recommend it to a friend.,2020,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,13
+1505,"Yes, for sure. Co-op meant I graduated with a year of experience. It took time to see the benefit.",2020,School of Computing,Lakeside,Undergraduate,BS Computer Science,19
+1506,No. There is no real advantage once you are in the job. Looking back it was worth it.,2025,School of Law,Harbor City,Graduate,JD,18
+1507,The career fair was where I found my first role. It took time to see the benefit.,2019,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,17
+1508,Yes. The curriculum was updated every year.,2025,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,7
+1509,"Yes, co-op",2025,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,2
+1510,"Absolutely. Small classes meant the faculty knew my name. Also, the co-op cycle let me try three different industries. Other students might see it differently.",2025,College of Engineering,Harbor City,Graduate,MS Civil Engineering,25
+1511,"Yes, for sure. The hands on projects felt like real world work experience. Also, recruiters come to campus every term. I would recommend it to a friend.",2020,School of Computing,Lakeside,Undergraduate,BS Computer Science,27
+1512,Not really. A degree is a degree and the school does not matter much. I would recommend it to a friend.,2019,School of Computing,Lakeside,Graduate,MS Data Science,21
+1513,"Yes. The Harborview name opens doors with regional employers. Also, recruiters come to campus every term. I would recommend it to a friend.",2024,School of Law,Lakeside,Graduate,JD,23
+1514,The hands on projects felt like real world work experience. I would recommend it to a friend.,2019,College of Engineering,Harbor City,Graduate,MS Civil Engineering,17
+1515,Class projects used real world data from local companies. Looking back it was worth it.,2025,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,15
+1516,"Definitely, the alumni network answered every message I sent. Also, the hands on projects felt like real world work experience. Other students might see it differently.",2020,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,26
+1517,"Yes, for sure. The connections I made through clubs helped more than my grades. Looking back it was worth it.",2020,Marlow School of Business,Lakeside,Undergraduate,BS Business Administration,20
+1518,"Yes, the professors had worked in the field and it showed.",2021,College of Health Sciences,Harbor City,Graduate,MS Public Health,11
+1519,"Definitely, small classes meant the faculty knew my name. Also, the work placement program gave me two co-ops before I graduated. Other students might see it differently.",2025,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,27
+1520,"Yes, for sure. I had industry experience that classmates from other schools did not. Also, networking events put me in front of hiring managers. Other students might see it differently.",2021,College of Health Sciences,Harbor City,Graduate,MS Public Health,30
+1521,Yes,2020,College of Arts and Design,Lakeside,Graduate,MFA Film,1
+1522,Not much. The tuition left me with a lot of debt. I would recommend it to a friend.,2022,School of Computing,Harbor City,Graduate,MS Data Science,18
+1523,The co-op cycle let me try three different industries. Other students might see it differently.,2020,School of Law,Harbor City,Graduate,JD,15
+1524,Employers recognize the brand on my resume. I would recommend it to a friend.,2021,College of Continuing Studies,Harbor City,Graduate,MS Analytics,14
+1525,"No, the tuition left me with a lot of debt. Also, there is no real advantage once you are in the job. It took time to see the benefit.",2022,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,29
+1526,The curriculum was updated every year. Looking back it was worth it.,2022,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,12
+1527,"No. There is no real advantage once you are in the job. Also, the pace caused real stress and burnout. Other students might see it differently.",2022,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,26
+1528,The connections I made through clubs helped more than my grades. I would recommend it to a friend.,2023,School of Computing,Harbor City,Undergraduate,BS Computer Science,18
+1529,The network,2025,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,2
+1530,Yes. The connections I made through clubs helped more than my grades. This mattered most in my first job search.,2021,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,20
+1531,No. My friends from other schools landed the same roles. Other students might see it differently.,2025,School of Computing,Harbor City,Graduate,MS Data Science,16
+1532,Not much. A degree is a degree and the school does not matter much.,2022,School of Law,Lakeside,Graduate,JD,14
+1533,"Definitely, the work placement program gave me two co-ops before I graduated. This mattered most in my first job search.",2019,School of Computing,Harbor City,Undergraduate,BS Computer Science,20
+1534,Employers recognize the brand on my resume.,2025,School of Computing,Lakeside,Undergraduate,BS Computer Science,7
+1535,"Yes, but class projects used real world data from local companies, the pace caused real stress and burnout. This mattered most in my first job search.",2022,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,26
+1536,"Class projects used real world data from local companies. Also, employers recognize the brand on my resume. Other students might see it differently.",2020,School of Law,Harbor City,Graduate,JD,23
+1537,Small classes meant the faculty knew my name. Looking back it was worth it.,2025,School of Computing,Lakeside,Graduate,MS Data Science,14
+1538,"No. My friends from other schools landed the same roles. Also, there is no real advantage once you are in the job.",2022,College of Engineering,Harbor City,Graduate,MS Civil Engineering,22
+1539,"In some ways yes, but class projects used real world data from local companies, a degree is a degree and the school does not matter much. Also, the Harborview name opens doors with regional employers. This mattered most in my first job search.",2025,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,43
+1540,Absolutely. The school has a strong reputation in the city. I would recommend it to a friend.,2024,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,17
+1541,"Yes, co-op",2025,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,2
+1542,The professors had worked in the field and it showed. This mattered most in my first job search.,2022,School of Computing,Harbor City,Graduate,MS Data Science,18
+1543,Career services rewrote my resume and it worked.,2023,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,8
+1544,"Yes, co-op meant I graduated with a year of experience. I would recommend it to a friend.",2021,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,17
+1545,The co-op cycle let me try three different industries. Looking back it was worth it.,2019,College of Engineering,Harbor City,Graduate,MS Civil Engineering,15
+1546,"Yes, my internship turned into a job offer. Also, co-op meant I graduated with a year of experience. Looking back it was worth it.",2022,College of Engineering,Harbor City,Graduate,MS Civil Engineering,24
+1547,"Not really. There is no real advantage once you are in the job. Also, the pace caused real stress and burnout. Looking back it was worth it.",2020,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,27
+1548,No. There is no real advantage once you are in the job. This mattered most in my first job search.,2025,School of Law,Harbor City,Graduate,JD,20
+1549,"In some ways yes, but networking events put me in front of hiring managers, the tuition left me with a lot of debt. Also, the co-op cycle let me try three different industries. It took time to see the benefit.",2021,College of Engineering,Harbor City,Graduate,MS Civil Engineering,40
+1550,"Definitely, the curriculum was updated every year. It took time to see the benefit.",2021,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,14
+1551,The hands on projects felt like real world work experience. It took time to see the benefit.,2020,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,17
+1552,"Networking events put me in front of hiring managers. Also, the work placement program gave me two co-ops before I graduated. I would recommend it to a friend.",2021,College of Engineering,Harbor City,Graduate,MS Civil Engineering,28
+1553,"Definitely, networking events put me in front of hiring managers.",2023,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,10
+1554,"In some ways yes, but small classes meant the faculty knew my name, the pace caused real stress and burnout.",2022,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,20
+1555,Small classes meant the faculty knew my name.,2024,College of Continuing Studies,Harbor City,Graduate,MS Analytics,8
+1556,Not sure,2019,School of Computing,Lakeside,Graduate,MS Data Science,2
+1557,"Yes, for sure. The professors had worked in the field and it showed. I would recommend it to a friend.",2025,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,20
+1558,The connections I made through clubs helped more than my grades.,2022,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,11
+1559,"Absolutely. Employers recognize the brand on my resume. Also, the connections I made through clubs helped more than my grades. It took time to see the benefit.",2021,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,27
+1560,"Yes, for sure. The career fair was where I found my first role. This mattered most in my first job search.",2025,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,21
+1561,Not really. A degree is a degree and the school does not matter much. Other students might see it differently.,2025,College of Health Sciences,Lakeside,Graduate,MS Public Health,20
+1562,Career services rewrote my resume and it worked. This mattered most in my first job search.,2020,School of Law,Harbor City,Graduate,JD,16
+1563,Not really. The pace caused real stress and burnout. It took time to see the benefit.,2024,College of Continuing Studies,Harbor City,Graduate,MS Analytics,16
+1564,The school has a strong reputation in the city. Other students might see it differently.,2024,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,15
+1565,"Yes, the career fair was where I found my first role.",2020,School of Law,Harbor City,Graduate,JD,11
+1566,Career services rewrote my resume and it worked. I would recommend it to a friend.,2022,School of Computing,Harbor City,Graduate,MS Data Science,15
+1567,Networking events put me in front of hiring managers. This mattered most in my first job search.,2020,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,17
+1568,The alumni network answered every message I sent. This mattered most in my first job search.,2021,Marlow School of Business,Harbor City,Graduate,MBA,16
+1569,No. The pace caused real stress and burnout. Looking back it was worth it.,2020,College of Health Sciences,Lakeside,Graduate,MS Public Health,14
+1570,"Definitely, employers recognize the brand on my resume. Other students might see it differently.",2024,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,14
+1571,"Definitely, small classes meant the faculty knew my name.",2022,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,9
+1572,"Yes, for sure. Co-op meant I graduated with a year of experience. This mattered most in my first job search.",2022,College of Health Sciences,Harbor City,Graduate,MS Public Health,20
+1573,Absolutely. The connections I made through clubs helped more than my grades.,2019,School of Computing,Harbor City,Undergraduate,BS Computer Science,12
+1574,The work placement program gave me two co-ops before I graduated. It took time to see the benefit.,2024,College of Continuing Studies,Harbor City,Graduate,MS Analytics,18
+1575,No,2021,School of Computing,Lakeside,Undergraduate,BS Computer Science,1
+1576,"The hands on projects felt like real world work experience. Also, networking events put me in front of hiring managers.",2019,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,20
+1577,Absolutely. The co-op cycle let me try three different industries.,2025,College of Engineering,Harbor City,Graduate,MS Civil Engineering,10
+1578,"Yes, for sure. The connections I made through clubs helped more than my grades. Other students might see it differently.",2022,Marlow School of Business,Lakeside,Undergraduate,BS Business Administration,20
+1579,Not sure,2021,College of Health Sciences,Lakeside,Undergraduate,BS Nursing,2
+1580,"Yes, the alumni network answered every message I sent. Other students might see it differently.",2023,Marlow School of Business,Harbor City,Graduate,MBA,15
+1581,"The career fair was where I found my first role. Also, employers recognize the brand on my resume. Other students might see it differently.",2023,School of Computing,Harbor City,Undergraduate,BS Computer Science,24
+1582,The co-op cycle let me try three different industries. It took time to see the benefit.,2023,College of Engineering,Harbor City,Graduate,MS Civil Engineering,16
+1583,Not really. A degree is a degree and the school does not matter much. It took time to see the benefit.,2019,College of Engineering,Harbor City,Graduate,MS Civil Engineering,21
+1584,Absolutely. The professors had worked in the field and it showed. It took time to see the benefit.,2023,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,18
+1585,Not much. My friends from other schools landed the same roles. Looking back it was worth it.,2024,College of Continuing Studies,Harbor City,Graduate,MS Analytics,17
+1586,"Yes, but the co-op cycle let me try three different industries, the tuition left me with a lot of debt. It took time to see the benefit.",2021,School of Computing,Harbor City,Graduate,MS Data Science,27
+1587,"No, there is no real advantage once you are in the job. Also, the pace caused real stress and burnout.",2021,School of Law,Harbor City,Graduate,JD,20
+1588,"Absolutely. The co-op cycle let me try three different industries. Also, employers recognize the brand on my resume.",2024,School of Computing,Harbor City,Undergraduate,BS Computer Science,18
+1589,The alumni network answered every message I sent. Other students might see it differently.,2025,School of Computing,Harbor City,Graduate,MS Data Science,14
+1590,"Definitely, the work placement program gave me two co-ops before I graduated. Also, the Harborview name opens doors with regional employers. Looking back it was worth it.",2019,College of Engineering,Lakeside,Graduate,MS Civil Engineering,27
+1591,"Employers recognize the brand on my resume. Also, small classes meant the faculty knew my name. I would recommend it to a friend.",2021,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,23
+1592,"Yes, but I had industry experience that classmates from other schools did not, there is no real advantage once you are in the job. Also, the alumni network answered every message I sent. Looking back it was worth it.",2020,College of Health Sciences,Harbor City,Graduate,MS Public Health,39
+1593,"Yes, recruiters come to campus every term.",2024,School of Computing,Harbor City,Graduate,MS Data Science,7
+1594,"Yes, for sure. The co-op cycle let me try three different industries. Also, I had industry experience that classmates from other schools did not. Other students might see it differently.",2020,School of Computing,Harbor City,Undergraduate,BS Computer Science,30
+1595,The work placement program gave me two co-ops before I graduated. It took time to see the benefit.,2019,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,18
+1596,n/a,2019,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,1
+1597,Career services rewrote my resume and it worked. This mattered most in my first job search.,2025,Marlow School of Business,Lakeside,Graduate,MBA,16
+1598,"Yes, for sure. Networking events put me in front of hiring managers. Also, the Harborview name opens doors with regional employers.",2020,Marlow School of Business,Lakeside,Undergraduate,BS Business Administration,21
+1599,My internship turned into a job offer.,2021,College of Engineering,Harbor City,Graduate,MS Civil Engineering,7
+1600,Networking events put me in front of hiring managers. Looking back it was worth it.,2022,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,15
+1601,I had industry experience that classmates from other schools did not.,2023,College of Engineering,Harbor City,Graduate,MS Civil Engineering,11
+1602,The co-op cycle let me try three different industries. This mattered most in my first job search.,2019,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,17
+1603,"Yes, for sure. The work placement program gave me two co-ops before I graduated. I would recommend it to a friend.",2022,School of Computing,Harbor City,Undergraduate,BS Computer Science,21
+1604,"No, my friends from other schools landed the same roles. I would recommend it to a friend.",2022,School of Law,Harbor City,Graduate,JD,17
+1605,Small classes meant the faculty knew my name. This mattered most in my first job search.,2023,College of Health Sciences,Harbor City,Graduate,MS Public Health,16
+1606,"No, my friends from other schools landed the same roles. Also, the pace caused real stress and burnout. Other students might see it differently.",2021,School of Computing,Lakeside,Undergraduate,BS Computer Science,24
+1607,No. My friends from other schools landed the same roles. Looking back it was worth it.,2020,Marlow School of Business,Harbor City,Graduate,MBA,16
+1608,"Yes, but networking events put me in front of hiring managers, a degree is a degree and the school does not matter much. Also, the alumni network answered every message I sent.",2019,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,32
+1609,"Yes, for sure. Small classes meant the faculty knew my name. This mattered most in my first job search.",2021,College of Health Sciences,Lakeside,Graduate,MS Public Health,19
+1610,"The connections I made through clubs helped more than my grades. Also, the alumni network answered every message I sent. Other students might see it differently.",2025,Marlow School of Business,Harbor City,Graduate,MBA,26
+1611,"Yes, co-op",2024,College of Engineering,Lakeside,Graduate,MS Civil Engineering,2
+1612,Absolutely. I had industry experience that classmates from other schools did not.,2021,Marlow School of Business,Harbor City,Graduate,MBA,12
+1613,"No. A degree is a degree and the school does not matter much. Also, there is no real advantage once you are in the job. Other students might see it differently.",2024,School of Computing,Harbor City,Graduate,MS Data Science,31
+1614,"No, there is no real advantage once you are in the job. Also, my friends from other schools landed the same roles. I would recommend it to a friend.",2020,School of Computing,Harbor City,Graduate,MS Data Science,29
+1615,"Yes, class projects used real world data from local companies.",2020,School of Computing,Harbor City,Graduate,MS Data Science,10
+1616,Employers recognize the brand on my resume.,2022,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,7
+1617,"Yes, career services rewrote my resume and it worked. This mattered most in my first job search.",2022,School of Computing,Harbor City,Undergraduate,BS Computer Science,17
+1618,"Yes, for sure. The Harborview name opens doors with regional employers.",2021,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,11
+1619,Absolutely. I had industry experience that classmates from other schools did not.,2020,School of Computing,Harbor City,Graduate,MS Data Science,12
+1620,"It depends, my internship turned into a job offer.",2023,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,9
+1621,"Yes, the curriculum was updated every year. Also, the connections I made through clubs helped more than my grades. Looking back it was worth it.",2021,Marlow School of Business,Harbor City,Graduate,MBA,25
+1622,Absolutely. The connections I made through clubs helped more than my grades.,2021,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,12
+1623,"Definitely, the professors had worked in the field and it showed. Also, the career fair was where I found my first role. This mattered most in my first job search.",2024,School of Computing,Harbor City,Undergraduate,BS Computer Science,30
+1624,"No. There is no real advantage once you are in the job. Also, the pace caused real stress and burnout. This mattered most in my first job search.",2020,School of Law,Harbor City,Graduate,JD,28
+1625,"Yes, career services rewrote my resume and it worked. I would recommend it to a friend.",2024,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,16
+1626,"No. The pace caused real stress and burnout. Also, my friends from other schools landed the same roles. Other students might see it differently.",2024,College of Engineering,Lakeside,Graduate,MS Civil Engineering,24
+1627,n/a,2021,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,1
+1628,"Yes. The school has a strong reputation in the city. Also, recruiters come to campus every term. I would recommend it to a friend.",2022,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,24
+1629,The professors had worked in the field and it showed. Looking back it was worth it.,2024,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,16
+1630,The work placement program gave me two co-ops before I graduated. This mattered most in my first job search.,2020,School of Law,Lakeside,Graduate,JD,19
+1631,"Definitely, the alumni network answered every message I sent. I would recommend it to a friend.",2025,Marlow School of Business,Lakeside,Graduate,MBA,16
+1632,"My internship turned into a job offer. Also, the work placement program gave me two co-ops before I graduated. I would recommend it to a friend.",2021,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,26
+1633,Not really. My friends from other schools landed the same roles. Other students might see it differently.,2019,School of Law,Harbor City,Graduate,JD,17
+1634,"Yes, career services rewrote my resume and it worked.",2020,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,9
+1635,Employers recognize the brand on my resume. It took time to see the benefit.,2023,Marlow School of Business,Harbor City,Graduate,MBA,14
+1636,"The connections I made through clubs helped more than my grades. Also, I had industry experience that classmates from other schools did not. Other students might see it differently.",2021,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,29
+1637,No comment,2020,School of Computing,Lakeside,Graduate,MS Data Science,2
+1638,"Yes, co-op",2021,College of Health Sciences,Harbor City,Graduate,MS Public Health,2
+1639,"Yes, networking events put me in front of hiring managers. Other students might see it differently.",2021,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,16
+1640,"Yes. The alumni network answered every message I sent. Also, the work placement program gave me two co-ops before I graduated. I would recommend it to a friend.",2019,College of Arts and Design,Lakeside,Undergraduate,BFA Graphic Design,28
+1641,"Yes. Co-op meant I graduated with a year of experience. Also, the school has a strong reputation in the city. Other students might see it differently.",2020,School of Computing,Harbor City,Undergraduate,BS Computer Science,26
+1642,"In some ways yes, but the connections I made through clubs helped more than my grades, a degree is a degree and the school does not matter much. Also, networking events put me in front of hiring managers. It took time to see the benefit.",2019,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,45
+1643,"Yes, the connections I made through clubs helped more than my grades.",2024,Marlow School of Business,Harbor City,Graduate,MBA,12
+1644,Not much. The tuition left me with a lot of debt. I would recommend it to a friend.,2020,School of Computing,Harbor City,Graduate,MS Data Science,18
+1645,Co-op meant I graduated with a year of experience. Looking back it was worth it.,2019,College of Health Sciences,Lakeside,Undergraduate,BS Nursing,15
+1646,Not much. A degree is a degree and the school does not matter much. It took time to see the benefit.,2021,College of Engineering,Harbor City,Graduate,MS Civil Engineering,21
+1647,The connections I made through clubs helped more than my grades. Other students might see it differently.,2020,Marlow School of Business,Lakeside,Graduate,MBA,17
+1648,"In some ways yes, but the alumni network answered every message I sent, a degree is a degree and the school does not matter much. I would recommend it to a friend.",2019,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,32
+1649,Absolutely. The co-op cycle let me try three different industries. Other students might see it differently.,2019,School of Computing,Harbor City,Graduate,MS Data Science,16
+1650,Yes. The Harborview name opens doors with regional employers.,2025,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,9
+1651,"Yes, but the hands on projects felt like real world work experience, the pace caused real stress and burnout. I would recommend it to a friend.",2020,College of Continuing Studies,Harbor City,Graduate,MS Analytics,26
+1652,"Definitely, the school has a strong reputation in the city.",2020,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,10
+1653,"In some ways yes, but the work placement program gave me two co-ops before I graduated, the tuition left me with a lot of debt. Also, the connections I made through clubs helped more than my grades.",2019,School of Law,Harbor City,Graduate,JD,37
+1654,"Not really. There is no real advantage once you are in the job. Also, the tuition left me with a lot of debt. Other students might see it differently.",2020,Marlow School of Business,Harbor City,Graduate,MBA,29
+1655,"Definitely, the hands on projects felt like real world work experience.",2021,College of Health Sciences,Harbor City,Graduate,MS Public Health,11
+1656,"Yes, the alumni network answered every message I sent.",2021,College of Health Sciences,Harbor City,Graduate,MS Public Health,9
+1657,"Absolutely. The co-op cycle let me try three different industries. Also, employers recognize the brand on my resume.",2019,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,18
+1658,"Class projects used real world data from local companies. Also, I had industry experience that classmates from other schools did not. Looking back it was worth it.",2020,College of Health Sciences,Harbor City,Graduate,MS Public Health,27
+1659,"In some ways yes, but networking events put me in front of hiring managers, the pace caused real stress and burnout. Also, class projects used real world data from local companies.",2019,College of Arts and Design,Lakeside,Undergraduate,BFA Graphic Design,31
+1660,Absolutely. Small classes meant the faculty knew my name. Looking back it was worth it.,2024,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,15
+1661,"The school has a strong reputation in the city. Also, the Harborview name opens doors with regional employers. Looking back it was worth it.",2019,School of Law,Harbor City,Graduate,JD,24
+1662,"Yes, for sure. Co-op meant I graduated with a year of experience. Looking back it was worth it.",2019,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,18
+1663,Networking events put me in front of hiring managers. It took time to see the benefit.,2020,Marlow School of Business,Harbor City,Graduate,MBA,16
+1664,"Yes, for sure. The connections I made through clubs helped more than my grades. I would recommend it to a friend.",2023,Marlow School of Business,Lakeside,Graduate,MBA,21
+1665,Not really. My friends from other schools landed the same roles. I would recommend it to a friend.,2025,Marlow School of Business,Lakeside,Graduate,MBA,18
+1666,The professors had worked in the field and it showed. This mattered most in my first job search.,2023,College of Engineering,Harbor City,Graduate,MS Civil Engineering,18
+1667,Not really. The pace caused real stress and burnout. Other students might see it differently.,2023,College of Engineering,Harbor City,Graduate,MS Civil Engineering,15
+1668,Not much. The tuition left me with a lot of debt. I would recommend it to a friend.,2019,College of Health Sciences,Lakeside,Graduate,MS Public Health,18
+1669,Career services rewrote my resume and it worked.,2022,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,8
+1670,The professors had worked in the field and it showed.,2025,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,10
+1671,Absolutely. The professors had worked in the field and it showed. It took time to see the benefit.,2020,School of Law,Harbor City,Graduate,JD,18
+1672,"No, a degree is a degree and the school does not matter much.",2024,School of Computing,Harbor City,Graduate,MS Data Science,13
+1673,"Yes. The work placement program gave me two co-ops before I graduated. Also, the professors had worked in the field and it showed.",2019,College of Engineering,Harbor City,Graduate,MS Civil Engineering,23
+1674,Not much. A degree is a degree and the school does not matter much. This mattered most in my first job search.,2019,School of Law,Harbor City,Graduate,JD,22
+1675,"In some ways yes, but the school has a strong reputation in the city, my friends from other schools landed the same roles. Looking back it was worth it.",2025,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,29
+1676,Networking events put me in front of hiring managers. Looking back it was worth it.,2019,College of Arts and Design,Harbor City,Graduate,MFA Film,15
+1677,Absolutely. The alumni network answered every message I sent. It took time to see the benefit.,2023,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,16
+1678,"Yes, I had industry experience that classmates from other schools did not. Also, the curriculum was updated every year.",2022,School of Law,Lakeside,Graduate,JD,19
+1679,"Not sure. Career services rewrote my resume and it worked. Also, the Harborview name opens doors with regional employers. This mattered most in my first job search.",2024,School of Law,Harbor City,Graduate,JD,27
+1680,Yes. The work placement program gave me two co-ops before I graduated.,2021,College of Health Sciences,Harbor City,Graduate,MS Public Health,12
+1681,"Yes, for sure. The hands on projects felt like real world work experience. Also, employers recognize the brand on my resume.",2020,College of Continuing Studies,Harbor City,Graduate,MS Analytics,21
+1682,"Definitely, the Harborview name opens doors with regional employers. Also, the co-op cycle let me try three different industries. Looking back it was worth it.",2021,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,25
+1683,Not much. My friends from other schools landed the same roles.,2020,School of Law,Lakeside,Graduate,JD,11
+1684,"In some ways yes, but I had industry experience that classmates from other schools did not, a degree is a degree and the school does not matter much. Also, class projects used real world data from local companies. It took time to see the benefit.",2023,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,45
+1685,"Not much. The tuition left me with a lot of debt. Also, my friends from other schools landed the same roles. I would recommend it to a friend.",2019,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,28
+1686,"I had industry experience that classmates from other schools did not. Also, the Harborview name opens doors with regional employers.",2024,School of Law,Harbor City,Graduate,JD,20
+1687,Employers recognize the brand on my resume.,2019,College of Arts and Design,Lakeside,Graduate,MFA Film,7
+1688,Co-op,2023,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,1
+1689,"Yes, but the co-op cycle let me try three different industries, the tuition left me with a lot of debt. Other students might see it differently.",2019,College of Arts and Design,Harbor City,Graduate,MFA Film,26
+1690,"Yes, the alumni network answered every message I sent. It took time to see the benefit.",2022,Marlow School of Business,Lakeside,Graduate,MBA,16
+1691,Yes. The alumni network answered every message I sent. Other students might see it differently.,2021,Marlow School of Business,Harbor City,Graduate,MBA,15
+1692,Absolutely. Class projects used real world data from local companies.,2025,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,10
+1693,Not much. My friends from other schools landed the same roles. It took time to see the benefit.,2022,College of Arts and Design,Harbor City,Graduate,MFA Film,18
+1694,"Definitely, the connections I made through clubs helped more than my grades. Looking back it was worth it.",2021,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,18
+1695,"Co-op meant I graduated with a year of experience. Also, career services rewrote my resume and it worked. I would recommend it to a friend.",2021,School of Computing,Harbor City,Undergraduate,BS Computer Science,25
+1696,"Yes, for sure. Co-op meant I graduated with a year of experience. Looking back it was worth it.",2024,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,18
+1697,"Not much. There is no real advantage once you are in the job. Also, a degree is a degree and the school does not matter much. Looking back it was worth it.",2019,School of Computing,Harbor City,Graduate,MS Data Science,32
+1698,Yes. The professors had worked in the field and it showed.,2025,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,11
+1699,No. There is no real advantage once you are in the job. I would recommend it to a friend.,2023,College of Engineering,Harbor City,Graduate,MS Civil Engineering,19
+1700,"Yes, but the work placement program gave me two co-ops before I graduated, the tuition left me with a lot of debt. This mattered most in my first job search.",2022,College of Continuing Studies,Harbor City,Graduate,MS Analytics,30
+1701,"Definitely, the school has a strong reputation in the city.",2023,Marlow School of Business,Harbor City,Graduate,MBA,10
+1702,"Definitely, networking events put me in front of hiring managers. Also, class projects used real world data from local companies. Other students might see it differently.",2021,College of Continuing Studies,Lakeside,Graduate,MS Analytics,26
+1703,The curriculum was updated every year. Looking back it was worth it.,2025,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,12
+1704,Yes,2023,School of Computing,Harbor City,Graduate,MS Data Science,1
+1705,"In some ways yes, but my internship turned into a job offer, a degree is a degree and the school does not matter much.",2024,School of Computing,Lakeside,Graduate,MS Data Science,24
+1706,n/a,2022,College of Engineering,Lakeside,Graduate,MS Civil Engineering,1
+1707,Absolutely. The curriculum was updated every year. This mattered most in my first job search.,2019,College of Arts and Design,Harbor City,Graduate,MFA Film,15
+1708,Absolutely. The curriculum was updated every year.,2024,School of Computing,Harbor City,Graduate,MS Data Science,7
+1709,"Yes, the connections I made through clubs helped more than my grades.",2023,School of Computing,Harbor City,Graduate,MS Data Science,12
+1710,"No. There is no real advantage once you are in the job. Also, the tuition left me with a lot of debt. It took time to see the benefit.",2020,College of Continuing Studies,Harbor City,Graduate,MS Analytics,29
+1711,"Yes, small classes meant the faculty knew my name. Also, the hands on projects felt like real world work experience.",2025,School of Computing,Harbor City,Graduate,MS Data Science,20
+1712,"Definitely, the curriculum was updated every year.",2021,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,7
+1713,"The professors had worked in the field and it showed. Also, recruiters come to campus every term. I would recommend it to a friend.",2022,College of Arts and Design,Harbor City,Graduate,MFA Film,24
+1714,No comment,2022,College of Engineering,Lakeside,Graduate,MS Civil Engineering,2
+1715,"Yes, for sure. My internship turned into a job offer.",2020,School of Computing,Harbor City,Graduate,MS Data Science,10
+1716,"Yes, for sure. The professors had worked in the field and it showed. Also, I had industry experience that classmates from other schools did not. Looking back it was worth it.",2023,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,31
+1717,"Absolutely. The alumni network answered every message I sent. Also, networking events put me in front of hiring managers. This mattered most in my first job search.",2020,Marlow School of Business,Lakeside,Graduate,MBA,27
+1718,Yes. I had industry experience that classmates from other schools did not. This mattered most in my first job search.,2021,School of Computing,Harbor City,Graduate,MS Data Science,20
+1719,"Not really. The pace caused real stress and burnout. Also, my friends from other schools landed the same roles. Looking back it was worth it.",2020,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,25
+1720,"The hands on projects felt like real world work experience. Also, the professors had worked in the field and it showed. Looking back it was worth it.",2021,College of Health Sciences,Harbor City,Graduate,MS Public Health,27
+1721,The alumni network answered every message I sent. Looking back it was worth it.,2019,Marlow School of Business,Harbor City,Graduate,MBA,14
+1722,Not really. A degree is a degree and the school does not matter much.,2025,College of Engineering,Harbor City,Graduate,MS Civil Engineering,14
+1723,Employers recognize the brand on my resume. This mattered most in my first job search.,2022,College of Engineering,Harbor City,Graduate,MS Civil Engineering,15
+1724,"Not really. The pace caused real stress and burnout. Also, a degree is a degree and the school does not matter much.",2019,School of Law,Lakeside,Graduate,JD,22
+1725,Yes. Co-op meant I graduated with a year of experience.,2023,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,10
+1726,"Definitely, the Harborview name opens doors with regional employers.",2023,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,9
+1727,Yes. Small classes meant the faculty knew my name. It took time to see the benefit.,2022,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,16
+1728,"No, my friends from other schools landed the same roles. Also, the tuition left me with a lot of debt. I would recommend it to a friend.",2023,Marlow School of Business,Harbor City,Graduate,MBA,27
+1729,Not much. The tuition left me with a lot of debt. Other students might see it differently.,2019,College of Continuing Studies,Lakeside,Undergraduate,BS Project Management,17
+1730,Not really. A degree is a degree and the school does not matter much. It took time to see the benefit.,2021,College of Health Sciences,Harbor City,Graduate,MS Public Health,21
+1731,"Yes, I had industry experience that classmates from other schools did not. It took time to see the benefit.",2020,College of Health Sciences,Lakeside,Undergraduate,BS Nursing,19
+1732,Not really. The pace caused real stress and burnout. I would recommend it to a friend.,2020,College of Engineering,Lakeside,Graduate,MS Civil Engineering,16
+1733,Career services rewrote my resume and it worked. I would recommend it to a friend.,2025,School of Computing,Harbor City,Undergraduate,BS Computer Science,15
+1734,No. A degree is a degree and the school does not matter much. Looking back it was worth it.,2025,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,19
+1735,"No, there is no real advantage once you are in the job. Also, my friends from other schools landed the same roles. Looking back it was worth it.",2021,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,28
+1736,Absolutely. The work placement program gave me two co-ops before I graduated. I would recommend it to a friend.,2024,School of Computing,Harbor City,Undergraduate,BS Computer Science,19
+1737,"Yes. Small classes meant the faculty knew my name. Also, the connections I made through clubs helped more than my grades. Other students might see it differently.",2022,College of Continuing Studies,Harbor City,Graduate,MS Analytics,27
+1738,"Definitely, networking events put me in front of hiring managers. Other students might see it differently.",2021,College of Continuing Studies,Lakeside,Undergraduate,BS Project Management,16
+1739,"Definitely, the career fair was where I found my first role. Other students might see it differently.",2023,School of Law,Harbor City,Graduate,JD,17
+1740,"The hands on projects felt like real world work experience. Also, the co-op cycle let me try three different industries. Looking back it was worth it.",2019,School of Computing,Harbor City,Graduate,MS Data Science,26
+1741,"Definitely, the work placement program gave me two co-ops before I graduated. This mattered most in my first job search.",2022,School of Computing,Harbor City,Graduate,MS Data Science,20
+1742,"Yes, for sure. Small classes meant the faculty knew my name. I would recommend it to a friend.",2024,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,18
+1743,"Yes, co-op",2023,School of Computing,Harbor City,Undergraduate,BS Computer Science,2
+1744,The Harborview name opens doors with regional employers. It took time to see the benefit.,2022,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,15
+1745,"In some ways yes, but my internship turned into a job offer, a degree is a degree and the school does not matter much. Also, small classes meant the faculty knew my name. I would recommend it to a friend.",2024,School of Computing,Harbor City,Graduate,MS Data Science,40
+1746,No. The tuition left me with a lot of debt. It took time to see the benefit.,2021,School of Law,Harbor City,Graduate,JD,17
+1747,Absolutely. The alumni network answered every message I sent. Other students might see it differently.,2024,College of Arts and Design,Lakeside,Graduate,MFA Film,15
+1748,Absolutely. The connections I made through clubs helped more than my grades.,2023,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,12
+1749,"Yes, but the work placement program gave me two co-ops before I graduated, the pace caused real stress and burnout. Also, my internship turned into a job offer. Other students might see it differently.",2021,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,34
+1750,"Yes. Recruiters come to campus every term. Also, the connections I made through clubs helped more than my grades.",2023,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,19
+1751,Yes. Employers recognize the brand on my resume. I would recommend it to a friend.,2023,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,15
+1752,No. My friends from other schools landed the same roles.,2020,College of Arts and Design,Harbor City,Graduate,MFA Film,10
+1753,"Yes, I had industry experience that classmates from other schools did not. It took time to see the benefit.",2019,College of Health Sciences,Harbor City,Graduate,MS Public Health,19
+1754,"The school has a strong reputation in the city. Also, co-op meant I graduated with a year of experience. Looking back it was worth it.",2022,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,25
+1755,"Not really. A degree is a degree and the school does not matter much. Also, the tuition left me with a lot of debt.",2025,College of Health Sciences,Lakeside,Graduate,MS Public Health,24
+1756,"Yes, but networking events put me in front of hiring managers, there is no real advantage once you are in the job. Other students might see it differently.",2025,College of Arts and Design,Lakeside,Undergraduate,BFA Graphic Design,28
+1757,"Hard to say, class projects used real world data from local companies. Other students might see it differently.",2022,College of Arts and Design,Harbor City,Graduate,MFA Film,18
+1758,"Yes, for sure. I had industry experience that classmates from other schools did not. Also, the alumni network answered every message I sent. Looking back it was worth it.",2023,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,29
+1759,"No, a degree is a degree and the school does not matter much. I would recommend it to a friend.",2022,School of Law,Harbor City,Graduate,JD,20
+1760,"Yes. Co-op meant I graduated with a year of experience. Also, the connections I made through clubs helped more than my grades. This mattered most in my first job search.",2021,College of Engineering,Lakeside,Graduate,MS Civil Engineering,30
+1761,"Yes, for sure. Career services rewrote my resume and it worked.",2023,Marlow School of Business,Lakeside,Undergraduate,BS Business Administration,11
+1762,"Definitely, the work placement program gave me two co-ops before I graduated. It took time to see the benefit.",2019,School of Law,Lakeside,Graduate,JD,19
+1763,"No, my friends from other schools landed the same roles. This mattered most in my first job search.",2021,School of Computing,Harbor City,Graduate,MS Data Science,18
+1764,"No, my friends from other schools landed the same roles. Also, there is no real advantage once you are in the job. Other students might see it differently.",2021,College of Health Sciences,Harbor City,Graduate,MS Public Health,28
+1765,"The Harborview name opens doors with regional employers. Also, the hands on projects felt like real world work experience. It took time to see the benefit.",2023,School of Computing,Harbor City,Graduate,MS Data Science,26
+1766,"Yes, for sure. The curriculum was updated every year. Other students might see it differently.",2021,School of Computing,Harbor City,Graduate,MS Data Science,15
+1767,"Hard to say, the Harborview name opens doors with regional employers. I would recommend it to a friend.",2021,College of Engineering,Harbor City,Graduate,MS Civil Engineering,18
+1768,"No. The pace caused real stress and burnout. Also, the tuition left me with a lot of debt. Other students might see it differently.",2020,College of Continuing Studies,Harbor City,Graduate,MS Analytics,24
+1769,"The professors had worked in the field and it showed. Also, employers recognize the brand on my resume. Other students might see it differently.",2025,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,24
+1770,"Definitely, the co-op cycle let me try three different industries. I would recommend it to a friend.",2022,College of Engineering,Harbor City,Graduate,MS Civil Engineering,17
+1771,Yes. The alumni network answered every message I sent. I would recommend it to a friend.,2022,Marlow School of Business,Harbor City,Graduate,MBA,16
+1772,"Not much. The tuition left me with a lot of debt. Also, there is no real advantage once you are in the job. Other students might see it differently.",2022,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,29
+1773,Yes. The alumni network answered every message I sent.,2024,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,9
+1774,"No, the tuition left me with a lot of debt. It took time to see the benefit.",2020,School of Computing,Harbor City,Graduate,MS Data Science,17
+1775,Not really. My friends from other schools landed the same roles. This mattered most in my first job search.,2019,College of Continuing Studies,Harbor City,Graduate,MS Analytics,19
+1776,"Yes, but the curriculum was updated every year, the pace caused real stress and burnout. It took time to see the benefit.",2020,College of Health Sciences,Harbor City,Graduate,MS Public Health,22
+1777,"Yes, the curriculum was updated every year. I would recommend it to a friend.",2025,School of Computing,Harbor City,Undergraduate,BS Computer Science,14
+1778,"Definitely, recruiters come to campus every term. It took time to see the benefit.",2024,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,14
+1779,"Yes, for sure. My internship turned into a job offer. Also, the school has a strong reputation in the city. I would recommend it to a friend.",2020,School of Computing,Lakeside,Graduate,MS Data Science,27
+1780,Yes. The school has a strong reputation in the city. Other students might see it differently.,2020,School of Computing,Lakeside,Graduate,MS Data Science,16
+1781,"Not sure. The professors had worked in the field and it showed. Also, my internship turned into a job offer. I would recommend it to a friend.",2022,School of Computing,Harbor City,Undergraduate,BS Computer Science,27
+1782,Absolutely. Small classes meant the faculty knew my name. Other students might see it differently.,2021,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,15
+1783,Absolutely. The alumni network answered every message I sent. Looking back it was worth it.,2022,School of Computing,Harbor City,Undergraduate,BS Computer Science,15
+1784,Absolutely. The professors had worked in the field and it showed.,2025,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,11
+1785,"Employers recognize the brand on my resume. Also, the Harborview name opens doors with regional employers. I would recommend it to a friend.",2021,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,23
+1786,"Yes, co-op meant I graduated with a year of experience. I would recommend it to a friend.",2019,School of Computing,Lakeside,Undergraduate,BS Computer Science,17
+1787,"The co-op cycle let me try three different industries. Also, employers recognize the brand on my resume. This mattered most in my first job search.",2024,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,25
+1788,"Not really. A degree is a degree and the school does not matter much. Also, the tuition left me with a lot of debt. It took time to see the benefit.",2021,College of Engineering,Lakeside,Graduate,MS Civil Engineering,31
+1789,"Yes, the alumni network answered every message I sent. Also, the work placement program gave me two co-ops before I graduated. It took time to see the benefit.",2024,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,28
+1790,"Employers recognize the brand on my resume. Also, networking events put me in front of hiring managers. This mattered most in my first job search.",2023,School of Computing,Harbor City,Graduate,MS Data Science,25
+1791,"Yes, for sure. Career services rewrote my resume and it worked. Also, my internship turned into a job offer. It took time to see the benefit.",2023,College of Engineering,Harbor City,Graduate,MS Civil Engineering,26
+1792,"Yes, for sure. The connections I made through clubs helped more than my grades. This mattered most in my first job search.",2022,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,22
+1793,Networking events put me in front of hiring managers. It took time to see the benefit.,2019,College of Health Sciences,Harbor City,Graduate,MS Public Health,16
+1794,The hands on projects felt like real world work experience.,2022,College of Health Sciences,Lakeside,Undergraduate,BS Nursing,10
+1795,Yes. The work placement program gave me two co-ops before I graduated. This mattered most in my first job search.,2021,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,20
+1796,"Yes, for sure. Employers recognize the brand on my resume.",2022,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,10
+1797,"Yes, for sure. The curriculum was updated every year. Also, co-op meant I graduated with a year of experience. Looking back it was worth it.",2022,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,25
+1798,"Yes, for sure. The school has a strong reputation in the city. It took time to see the benefit.",2023,College of Continuing Studies,Harbor City,Graduate,MS Analytics,19
+1799,No. The tuition left me with a lot of debt. Other students might see it differently.,2019,College of Arts and Design,Harbor City,Graduate,MFA Film,16
+1800,"No, there is no real advantage once you are in the job. Looking back it was worth it.",2021,Marlow School of Business,Harbor City,Graduate,MBA,18
+1801,Not much. A degree is a degree and the school does not matter much.,2025,College of Engineering,Harbor City,Graduate,MS Civil Engineering,14
+1802,"Yes, networking events put me in front of hiring managers. Also, the school has a strong reputation in the city. It took time to see the benefit.",2021,College of Engineering,Harbor City,Graduate,MS Civil Engineering,27
+1803,The network,2021,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,2
+1804,Recruiters come to campus every term. It took time to see the benefit.,2021,College of Arts and Design,Harbor City,Graduate,MFA Film,13
+1805,"No. There is no real advantage once you are in the job. Also, the tuition left me with a lot of debt. This mattered most in my first job search.",2022,School of Law,Lakeside,Graduate,JD,30
+1806,"Absolutely. I had industry experience that classmates from other schools did not. Also, career services rewrote my resume and it worked. Other students might see it differently.",2021,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,27
+1807,"No. The pace caused real stress and burnout. Also, a degree is a degree and the school does not matter much.",2022,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,21
+1808,The alumni network answered every message I sent. Other students might see it differently.,2024,School of Computing,Lakeside,Undergraduate,BS Computer Science,14
+1809,Absolutely. Class projects used real world data from local companies. This mattered most in my first job search.,2024,School of Computing,Harbor City,Graduate,MS Data Science,18
+1810,The work placement program gave me two co-ops before I graduated. I would recommend it to a friend.,2022,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,18
+1811,"Yes, employers recognize the brand on my resume. Also, the school has a strong reputation in the city. Looking back it was worth it.",2021,Marlow School of Business,Harbor City,Graduate,MBA,24
+1812,Class projects used real world data from local companies. It took time to see the benefit.,2023,Marlow School of Business,Harbor City,Graduate,MBA,16
+1813,The alumni network answered every message I sent.,2020,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,8
+1814,"No, there is no real advantage once you are in the job. Also, the pace caused real stress and burnout. Looking back it was worth it.",2020,School of Law,Harbor City,Graduate,JD,26
+1815,Yes. Recruiters come to campus every term. This mattered most in my first job search.,2023,College of Engineering,Lakeside,Graduate,MS Civil Engineering,15
+1816,"In some ways yes, but the professors had worked in the field and it showed, there is no real advantage once you are in the job. Also, the curriculum was updated every year. Other students might see it differently.",2019,College of Health Sciences,Harbor City,Graduate,MS Public Health,39
+1817,"Yes, for sure. The hands on projects felt like real world work experience.",2024,School of Computing,Harbor City,Undergraduate,BS Computer Science,13
+1818,"Yes, for sure. Recruiters come to campus every term. Also, employers recognize the brand on my resume. Other students might see it differently.",2020,College of Health Sciences,Harbor City,Graduate,MS Public Health,23
+1819,"Yes, I had industry experience that classmates from other schools did not.",2020,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,12
+1820,"In some ways yes, but networking events put me in front of hiring managers, a degree is a degree and the school does not matter much.",2024,School of Computing,Harbor City,Undergraduate,BS Computer Science,26
+1821,"In some ways yes, but recruiters come to campus every term, the pace caused real stress and burnout. Also, the career fair was where I found my first role. It took time to see the benefit.",2021,School of Computing,Harbor City,Undergraduate,BS Computer Science,36
+1822,n/a,2024,School of Computing,Harbor City,Graduate,MS Data Science,1
+1823,"The co-op cycle let me try three different industries. Also, career services rewrote my resume and it worked. Looking back it was worth it.",2021,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,24
+1824,"Yes, networking events put me in front of hiring managers. This mattered most in my first job search.",2025,College of Health Sciences,Harbor City,Graduate,MS Public Health,18
+1825,"Definitely, the work placement program gave me two co-ops before I graduated. Also, the professors had worked in the field and it showed. Looking back it was worth it.",2024,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,29
+1826,"No. The tuition left me with a lot of debt. Also, a degree is a degree and the school does not matter much. This mattered most in my first job search.",2022,College of Arts and Design,Harbor City,Graduate,MFA Film,31
+1827,"Not much. My friends from other schools landed the same roles. Also, the tuition left me with a lot of debt. Looking back it was worth it.",2020,College of Engineering,Harbor City,Graduate,MS Civil Engineering,27
+1828,"Yes. Networking events put me in front of hiring managers. Also, my internship turned into a job offer. Looking back it was worth it.",2021,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,24
+1829,The alumni network answered every message I sent. This mattered most in my first job search.,2021,School of Computing,Lakeside,Undergraduate,BS Computer Science,16
+1830,I had industry experience that classmates from other schools did not. Looking back it was worth it.,2023,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,17
+1831,"Yes, for sure. The connections I made through clubs helped more than my grades. Also, the curriculum was updated every year.",2020,College of Health Sciences,Lakeside,Graduate,MS Public Health,21
+1832,"Yes, but the curriculum was updated every year, my friends from other schools landed the same roles. This mattered most in my first job search.",2020,College of Continuing Studies,Harbor City,Graduate,MS Analytics,25
+1833,"In some ways yes, but the hands on projects felt like real world work experience, my friends from other schools landed the same roles. Also, networking events put me in front of hiring managers.",2020,College of Health Sciences,Harbor City,Graduate,MS Public Health,34
+1834,No. The tuition left me with a lot of debt.,2023,College of Continuing Studies,Harbor City,Graduate,MS Analytics,10
+1835,"Not much. A degree is a degree and the school does not matter much. Also, my friends from other schools landed the same roles. I would recommend it to a friend.",2022,School of Law,Harbor City,Graduate,JD,31
+1836,"Yes, for sure. The alumni network answered every message I sent. Also, the curriculum was updated every year. It took time to see the benefit.",2019,School of Law,Lakeside,Graduate,JD,25
+1837,"Definitely, the alumni network answered every message I sent. Also, I had industry experience that classmates from other schools did not. It took time to see the benefit.",2021,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,28
+1838,"Yes, I had industry experience that classmates from other schools did not. Also, the hands on projects felt like real world work experience.",2021,School of Computing,Harbor City,Graduate,MS Data Science,23
+1839,The network,2019,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,2
+1840,"Yes, class projects used real world data from local companies. Also, small classes meant the faculty knew my name. Other students might see it differently.",2021,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,25
+1841,The co-op cycle let me try three different industries. This mattered most in my first job search.,2022,School of Computing,Harbor City,Graduate,MS Data Science,17
+1842,"Definitely, the co-op cycle let me try three different industries.",2020,College of Engineering,Harbor City,Graduate,MS Civil Engineering,10
+1843,"Definitely, employers recognize the brand on my resume. Also, class projects used real world data from local companies. I would recommend it to a friend.",2020,School of Computing,Harbor City,Undergraduate,BS Computer Science,25
+1844,"Yes, for sure. The hands on projects felt like real world work experience.",2021,College of Health Sciences,Harbor City,Graduate,MS Public Health,13
+1845,"Definitely, the school has a strong reputation in the city. Looking back it was worth it.",2024,School of Computing,Lakeside,Graduate,MS Data Science,16
+1846,Not really. The tuition left me with a lot of debt. Other students might see it differently.,2021,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,17
+1847,The professors had worked in the field and it showed. It took time to see the benefit.,2021,College of Health Sciences,Lakeside,Undergraduate,BS Nursing,17
+1848,Not much. There is no real advantage once you are in the job. Looking back it was worth it.,2021,School of Computing,Harbor City,Graduate,MS Data Science,19
+1849,Yes. Class projects used real world data from local companies.,2020,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,10
+1850,"Yes, the hands on projects felt like real world work experience. Also, co-op meant I graduated with a year of experience.",2019,School of Computing,Harbor City,Undergraduate,BS Computer Science,21
+1851,"Not really. There is no real advantage once you are in the job. Also, a degree is a degree and the school does not matter much. Looking back it was worth it.",2023,College of Arts and Design,Harbor City,Graduate,MFA Film,32
+1852,"Yes, for sure. My internship turned into a job offer. Other students might see it differently.",2019,School of Computing,Harbor City,Undergraduate,BS Computer Science,16
+1853,"Definitely, networking events put me in front of hiring managers. Also, the connections I made through clubs helped more than my grades. I would recommend it to a friend.",2025,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,29
+1854,"Career services rewrote my resume and it worked. Also, my internship turned into a job offer. I would recommend it to a friend.",2023,College of Engineering,Harbor City,Graduate,MS Civil Engineering,23
+1855,"Yes, the Harborview name opens doors with regional employers. Also, the work placement program gave me two co-ops before I graduated. It took time to see the benefit.",2025,Marlow School of Business,Harbor City,Graduate,MBA,28
+1856,"In some ways yes, but the alumni network answered every message I sent, there is no real advantage once you are in the job. Also, small classes meant the faculty knew my name. This mattered most in my first job search.",2023,School of Computing,Harbor City,Graduate,MS Data Science,41
+1857,"Yes, but the work placement program gave me two co-ops before I graduated, the pace caused real stress and burnout. This mattered most in my first job search.",2022,College of Engineering,Harbor City,Graduate,MS Civil Engineering,28
+1858,"Not really. There is no real advantage once you are in the job. Also, a degree is a degree and the school does not matter much. It took time to see the benefit.",2019,College of Health Sciences,Harbor City,Graduate,MS Public Health,33
+1859,"Employers recognize the brand on my resume. Also, the co-op cycle let me try three different industries.",2023,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,17
+1860,Not really. A degree is a degree and the school does not matter much. It took time to see the benefit.,2020,College of Continuing Studies,Harbor City,Graduate,MS Analytics,21
+1861,"Yes, the curriculum was updated every year. I would recommend it to a friend.",2022,College of Arts and Design,Harbor City,Graduate,MFA Film,14
+1862,Absolutely. Small classes meant the faculty knew my name.,2024,College of Health Sciences,Harbor City,Graduate,MS Public Health,9
+1863,"Yes. Class projects used real world data from local companies. Also, my internship turned into a job offer.",2020,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,18
+1864,"No, a degree is a degree and the school does not matter much. It took time to see the benefit.",2019,College of Health Sciences,Lakeside,Graduate,MS Public Health,20
+1865,Absolutely. Class projects used real world data from local companies.,2025,Marlow School of Business,Harbor City,Graduate,MBA,10
+1866,"Definitely, the Harborview name opens doors with regional employers. Other students might see it differently.",2025,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,15
+1867,Not really. The pace caused real stress and burnout. I would recommend it to a friend.,2020,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,16
+1868,The connections I made through clubs helped more than my grades. It took time to see the benefit.,2023,College of Health Sciences,Harbor City,Graduate,MS Public Health,18
+1869,"Definitely, career services rewrote my resume and it worked. It took time to see the benefit.",2020,School of Law,Harbor City,Graduate,JD,16
+1870,"Yes, for sure. Class projects used real world data from local companies.",2022,School of Computing,Harbor City,Graduate,MS Data Science,12
+1871,"The curriculum was updated every year. Also, the work placement program gave me two co-ops before I graduated.",2025,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,18
+1872,The school has a strong reputation in the city. It took time to see the benefit.,2025,Marlow School of Business,Lakeside,Undergraduate,BS Business Administration,16
+1873,"Yes, but the curriculum was updated every year, a degree is a degree and the school does not matter much. This mattered most in my first job search.",2023,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,28
+1874,"Definitely, the school has a strong reputation in the city. Also, small classes meant the faculty knew my name.",2023,College of Continuing Studies,Harbor City,Undergraduate,BS Project Management,19
+1875,Yes. The hands on projects felt like real world work experience. It took time to see the benefit.,2023,College of Continuing Studies,Harbor City,Graduate,MS Analytics,18
+1876,No. My friends from other schools landed the same roles. Looking back it was worth it.,2021,School of Law,Harbor City,Graduate,JD,16
+1877,Absolutely. The alumni network answered every message I sent. Other students might see it differently.,2020,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,15
+1878,"Yes, co-op",2025,Marlow School of Business,Lakeside,Undergraduate,BS Business Administration,2
+1879,"Yes, for sure. The work placement program gave me two co-ops before I graduated. I would recommend it to a friend.",2021,School of Computing,Harbor City,Undergraduate,BS Computer Science,21
+1880,"Recruiters come to campus every term. Also, small classes meant the faculty knew my name.",2023,School of Computing,Harbor City,Graduate,MS Data Science,15
+1881,Absolutely. My internship turned into a job offer.,2019,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,8
+1882,Not sure. I had industry experience that classmates from other schools did not. It took time to see the benefit.,2021,School of Computing,Harbor City,Undergraduate,BS Computer Science,20
+1883,Not sure. Class projects used real world data from local companies. Looking back it was worth it.,2024,College of Health Sciences,Harbor City,Undergraduate,BS Nursing,17
+1884,Absolutely. My internship turned into a job offer. Looking back it was worth it.,2019,College of Engineering,Lakeside,Undergraduate,BS Mechanical Engineering,14
+1885,Not much. A degree is a degree and the school does not matter much.,2024,College of Arts and Design,Lakeside,Undergraduate,BFA Graphic Design,14
+1886,"Definitely, I had industry experience that classmates from other schools did not. Also, the co-op cycle let me try three different industries.",2025,School of Computing,Harbor City,Graduate,MS Data Science,22
+1887,Absolutely. The work placement program gave me two co-ops before I graduated. Other students might see it differently.,2019,College of Arts and Design,Lakeside,Graduate,MFA Film,18
+1888,"Yes, for sure. Small classes meant the faculty knew my name. Other students might see it differently.",2025,College of Arts and Design,Harbor City,Undergraduate,BFA Graphic Design,17
+1889,"It depends, the Harborview name opens doors with regional employers. Also, networking events put me in front of hiring managers. This mattered most in my first job search.",2023,College of Arts and Design,Lakeside,Undergraduate,BFA Graphic Design,28
+1890,"My internship turned into a job offer. Also, co-op meant I graduated with a year of experience. It took time to see the benefit.",2021,College of Continuing Studies,Harbor City,Graduate,MS Analytics,24
+1891,"Yes, for sure. The connections I made through clubs helped more than my grades. Other students might see it differently.",2021,School of Computing,Harbor City,Undergraduate,BS Computer Science,20
+1892,"It depends, the connections I made through clubs helped more than my grades. Looking back it was worth it.",2022,Marlow School of Business,Harbor City,Undergraduate,BS Business Administration,19
+1893,"Absolutely. The professors had worked in the field and it showed. Also, the alumni network answered every message I sent.",2025,Marlow School of Business,Harbor City,Graduate,MBA,20
+1894,n/a,2023,College of Engineering,Harbor City,Undergraduate,BS Mechanical Engineering,1
+1895,Yes. Small classes meant the faculty knew my name.,2025,School of Computing,Harbor City,Graduate,MS Data Science,9
+1896,"Yes, for sure. The work placement program gave me two co-ops before I graduated. Other students might see it differently.",2025,School of Computing,Harbor City,Graduate,MS Data Science,20
+1897,"Yes, for sure. I had industry experience that classmates from other schools did not. This mattered most in my first job search.",2021,School of Computing,Harbor City,Graduate,MS Data Science,22
+1898,"Yes, for sure. Co-op meant I graduated with a year of experience. I would recommend it to a friend.",2019,School of Computing,Harbor City,Undergraduate,BS Computer Science,19
+1899,"Class projects used real world data from local companies. Also, I had industry experience that classmates from other schools did not.",2024,School of Computing,Lakeside,Undergraduate,BS Computer Science,21
+1900,Yes. I had industry experience that classmates from other schools did not. It took time to see the benefit.,2019,School of Computing,Harbor City,Graduate,MS Data Science,19

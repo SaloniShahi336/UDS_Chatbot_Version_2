@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Survey Insight Chat · Demo</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#message">Skip to question</a>
+  <div class="app">
+    <aside id="sidebar">
+      <button type="button" class="sidebar-toggle" id="sidebar-toggle" aria-controls="sidebar" aria-expanded="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+        <span class="sidebar-toggle-label">Hide menu</span>
+      </button>
+      <div class="brand">
+        <div class="brand-bar">
+          <span class="brand-n" aria-hidden="true">H</span>
+          <span class="brand-word">Harborview University (demo)</span>
+        </div>
+        <p class="brand-title">University Decision Support</p>
+      </div>
+      <button type="button" class="new-chat" id="new-chat">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        New chat
+      </button>
+      <nav aria-label="Sections">
+        <button type="button" class="nav is-on" data-view="chat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12M6 12h8M6 17h10"/><rect x="3" y="4" width="18" height="16" rx="3"/></svg>
+          Chat
+        </button>
+        <button type="button" class="nav" data-view="library">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h6v14H5zM13 5h6v14h-6z"/></svg>
+          Library
+        </button>
+        <button type="button" class="nav" data-view="evaluate">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v3H8z"/><rect x="5" y="6" width="14" height="14"/><path d="M8 13l2.5 2.5L16 10"/></svg>
+          Evaluation
+        </button>
+      </nav>
+      <div class="history" id="history">
+        <p class="history-label" id="history-label">History</p>
+        <div id="history-list" aria-labelledby="history-label"></div>
+      </div>
+      <p class="side-note" id="side-status">Loading the library…</p>
+    </aside>
+
+    <main>
+      <section id="chat" class="view">
+        <div class="thread" id="thread">
+          <div class="empty" id="empty">
+            <p class="eyebrow">University · UDS</p>
+            <h1 id="greeting">Good evening</h1>
+            <p class="greet-role">Demo on made-up survey data</p>
+            <p class="greet-line"><span>Ask what the advantage comments say.</span><span>Answers stay inside the filtered survey file.</span></p>
+            <div class="starters samples" id="starters">
+              <div class="sample-group">
+                <h2>Donut chart</h2>
+                <button type="button">How many say yes, and how many say no?</button>
+                <button type="button">What percent say yes in Continuing Studies?</button>
+                <button type="button">How do Marlow and Law students differ?</button>
+              </div>
+              <div class="sample-group">
+                <h2>Line graph</h2>
+                <button type="button">How has the yes share changed each year from 2019 to 2025?</button>
+              </div>
+              <div class="sample-group">
+                <h2>Bar chart</h2>
+                <button type="button">Which college says yes the most?</button>
+                <button type="button">What is the main reason students feel they have an edge?</button>
+                <button type="button">What do students say about networking?</button>
+              </div>
+              <div class="sample-group">
+                <h2>Table</h2>
+                <button type="button">Which reasons do undergraduate and graduate students give?</button>
+              </div>
+              <div class="sample-group">
+                <h2>No chart</h2>
+                <button type="button">What is the average starting salary?</button>
+                <button type="button">How do women in engineering differ from men?</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="composer-wrap">
+          <div class="dock">
+          <form id="composer">
+            <label class="sr" for="message">Ask about the advantage comments</label>
+            <textarea id="message" rows="1" placeholder="Ask about the advantage comments"></textarea>
+            <div class="composer-bar">
+              <div class="data-pick">
+                <span id="data-kicker">Data</span>
+                <div class="data-menu">
+                  <button type="button" class="model-button data-button" id="data-button" aria-haspopup="listbox" aria-expanded="false" aria-controls="data-options" aria-labelledby="data-kicker data-current">
+                    <span id="data-current">Loading…</span>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                  </button>
+                  <div class="model-panel data-panel" id="data-list" hidden>
+                    <div id="data-options" role="listbox" aria-labelledby="data-kicker"></div>
+                    <p class="data-note" id="data-note"></p>
+                  </div>
+                </div>
+              </div>
+              <div class="model-pick">
+                <span id="model-kicker">Model</span>
+                <div class="model-menu">
+                  <button type="button" class="model-button" id="model-button" aria-haspopup="listbox" aria-expanded="false" aria-controls="model-list" aria-labelledby="model-kicker model-current">
+                    <span id="model-current">Choose a model</span>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                  </button>
+                  <div class="model-panel" id="model-list" role="listbox" aria-labelledby="model-kicker" hidden></div>
+                </div>
+                <select id="chat-model" class="sr" tabindex="-1" aria-hidden="true"></select>
+              </div>
+              <button type="submit" id="send">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                <span class="sr">Send</span>
+              </button>
+            </div>
+          </form>
+          <p class="hint" id="hint"></p>
+          <p class="hint" id="data-hint" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="library" class="view" hidden>
+        <div class="library">
+          <header>
+            <p class="eyebrow">Source file</p>
+            <h1>Library</h1>
+            <p>Import the comment CSV. Chat answers use the hard-filtered text from the file that is loaded.</p>
+          </header>
+
+          <label class="drop" id="drop">
+            <input id="file" type="file" accept=".csv,text/csv">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V6M8 9l4-4 4 4M5 19h14"/></svg>
+            <strong>Import a CSV</strong>
+            <span>Drop it here, or click to choose a file. A comment column named cleaned_text or response_text is required.</span>
+          </label>
+          <p class="import-status" id="import-status" role="status"></p>
+
+          <details class="csv-format">
+            <summary>CSV format</summary>
+            <p>A UTF-8 CSV with a header row and one comment per row. Column names are not case-sensitive; rows with a blank comment are skipped.</p>
+            <ul>
+              <li><strong>Required:</strong> a comment column named <code>cleaned_text</code>, <code>response_text</code>, <code>response</code>, <code>comment</code>, <code>text</code>, or <code>answer</code>.</li>
+              <li><strong>Optional, for questions by group or year:</strong> <code>COLLEGE_DESC</code> or <code>college</code>; <code>CAMPUS_DESC</code> or <code>campus</code>; <code>STUDENT_LEVEL_DESC</code>, <code>student_level</code>, or <code>level</code>; <code>Year</code> (a number). Also read: <code>Dummy ID</code>/<code>id</code>/<code>response_id</code>, <code>DEGREE_DESC</code>/<code>degree</code>, <code>word_count</code>. A missing column shows as “Not recorded”, and questions by that group find nothing.</li>
+              <li><strong>Where:</strong> import it here, or put it in the project folder or <code>datasets/</code> to pick it from the chat’s Data menu.</li>
+            </ul>
+            <p>Example header: <code class="csv-example">Dummy ID,Year,COLLEGE_DESC,CAMPUS_DESC,STUDENT_LEVEL_DESC,cleaned_text</code></p>
+          </details>
+
+          <article class="file-card" id="file-card"></article>
+
+          <section class="survey-add" id="survey-add" aria-labelledby="survey-add-title">
+            <h2 id="survey-add-title">Add a new survey</h2>
+            <p class="lede">Upload any survey as CSV or Excel (.xlsx), up to 50 MB. It stays on this machine. You then confirm what each column is, choose the question type, and approve the themes to count.</p>
+            <label class="drop drop-small" id="survey-drop">
+              <input id="survey-file" type="file" accept=".csv,.xlsx,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">
+              <strong>Upload a survey file</strong>
+              <span>CSV or Excel. One row per response, with a header row.</span>
+            </label>
+            <p class="import-status" id="survey-status" role="status"></p>
+            <form class="survey-map" id="survey-map" hidden>
+              <h3>1. Name the survey</h3>
+              <label>Survey name <input id="survey-name" type="text" autocomplete="off" required></label>
+              <label>Survey question (as respondents saw it)
+                <textarea id="survey-question" rows="2" required></textarea>
+              </label>
+              <h3>2. Question type</h3>
+              <div class="survey-types" id="survey-types" role="radiogroup" aria-label="Question type"></div>
+              <h3>3. Confirm the columns</h3>
+              <p class="lede">Each column shows a few values and a best guess. Change any guess that is wrong. Columns that look like race, gender, ethnicity or sex are never loaded.</p>
+              <div class="map-wrap"><table class="map-table" id="map-table">
+                <thead><tr><th scope="col">Column</th><th scope="col">Sample values</th><th scope="col">Use as</th></tr></thead>
+                <tbody></tbody>
+              </table></div>
+              <p class="import-status" id="survey-map-status" role="status"></p>
+              <div class="survey-actions">
+                <button type="submit" class="solid" id="survey-save">Use this survey</button>
+                <button type="button" id="survey-cancel">Cancel</button>
+              </div>
+            </form>
+            <section class="theme-builder" id="theme-builder" hidden aria-labelledby="theme-builder-title"></section>
+            <div class="survey-list" id="survey-list"></div>
+          </section>
+
+          <h2>LLM connections</h2>
+          <p class="lede">Each connection is an endpoint, a model name, and a key. Pick which one answers; the others are kept. Keys stay on this machine and show only their last four characters. Until a connection with a key is active, chat answers come from the filtered counts.</p>
+          <section class="llm-status" aria-labelledby="llm-status-title">
+            <h3 id="llm-status-title">In use now</h3>
+            <dl id="llm-status" aria-live="polite"></dl>
+          </section>
+          <div class="conn-pick">
+            <label for="conn-select">Active connection</label>
+            <div class="conn-row">
+              <select id="conn-select"></select>
+              <button type="button" class="solid" id="conn-add">Add</button>
+              <button type="button" id="conn-delete">Delete</button>
+            </div>
+            <p class="conn-location" id="conn-location" role="status"></p>
+          </div>
+          <form id="settings" class="settings">
+            <p class="conn-form-title" id="conn-form-title">Edit connection</p>
+            <label>Name
+              <input id="conn-name" type="text" autocomplete="off" placeholder="Gemini, Ollama local, Dash">
+            </label>
+            <label>Endpoint
+              <input id="base-url" type="url" value="https://api.openai.com/v1">
+            </label>
+            <label>LLM name
+              <input id="model-name" type="text" value="gpt-4o-mini">
+            </label>
+            <label>LLM key
+              <input id="api-key" type="password" autocomplete="off" placeholder="Paste the LLM key">
+            </label>
+            <div class="settings-row">
+              <button type="submit" class="solid" id="conn-save">Save connection</button>
+              <button type="button" id="clear-key">Remove key</button>
+              <button type="button" id="conn-cancel" hidden>Cancel</button>
+            </div>
+            <p class="import-status" id="settings-status" role="status"></p>
+          </form>
+        </div>
+      </section>
+
+      <section id="evaluate" class="view" hidden>
+        <div class="panel">
+          <header>
+            <p class="eyebrow">Inspect</p>
+            <h1>Evaluation</h1>
+            <p>Every model is scored on the same six questions. The record follows <a href="https://inspect.aisi.org.uk/eval-logs.html" target="_blank" rel="noopener noreferrer">Inspect</a>, the open-source evaluation log from the UK AI Security Institute. Each sample stores the question, a target, the model output, and a score of correct or incorrect. The solver is the chat reply. The scorers are the checks already under an answer.</p>
+          </header>
+          <h2>Scorers</h2>
+          <ul class="scorer-list" id="eval-scorers"></ul>
+          <h2>Questions</h2>
+          <ul class="question-list" id="eval-questions"></ul>
+          <form id="eval-form">
+            <fieldset class="eval-models">
+              <legend>Models</legend>
+              <div id="eval-model-list"></div>
+            </fieldset>
+            <button type="submit" class="solid" id="eval-run">Run evaluation</button>
+          </form>
+          <p class="lede" id="eval-note">A model is called once for each question. Filtered counts stay on this machine. Up to four models can run together.</p>
+          <p class="import-status" id="eval-status" role="status"></p>
+          <div id="eval-results"></div>
+          <h2>Saved runs</h2>
+          <div class="saved-runs" id="eval-saved"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
