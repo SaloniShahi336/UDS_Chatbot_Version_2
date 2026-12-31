@@ -449,6 +449,12 @@ CONNECTIONS = Connections(CONNECTIONS_PATH)
 
 def load_settings() -> dict:
     conn = CONNECTIONS.active()
+    if DEMO_MODE:
+        # The host's environment variables always win in the demo, so changing
+        # LLM_MODEL (or the key) in Vercel takes effect without clearing saved state.
+        env = _legacy_settings()
+        if env.get("api_key"):
+            conn = {**conn, **{name: env[name] for name in ("api_key", "base_url", "model")}}
     return {
         "api_key": conn.get("api_key") or "",
         "base_url": (conn.get("base_url") or DEFAULT_SETTINGS["base_url"]).rstrip("/"),
@@ -503,6 +509,9 @@ def list_models(settings: dict, *, fetch=None, load_cache=None, save_cache=None)
     now. Pass fetch / load_cache / save_cache only from tests.
     """
     current = settings.get("model") or DEFAULT_SETTINGS["model"]
+    if DEMO_MODE:
+        # Visitors cannot switch the demo's model, so the menu shows only the one in use.
+        return _model_menu(current, [current], "", "", live=True)
     key = (settings.get("api_key") or "").strip()
     base = (settings.get("base_url") or "").rstrip("/")
     read_cache = load_cache or _load_model_cache
@@ -543,7 +552,8 @@ def _parse_model_response(status: int, raw: str) -> tuple[list[str], str]:
         except json.JSONDecodeError:
             body = None
     if status == 200 and body is not None:
-        names = _model_names(body)
+        # Gemini lists its models as "models/gemini-..."; chat calls use the bare name.
+        names = [name.removeprefix("models/") for name in _model_names(body)]
         if names:
             return names, ""
     return [], _provider_reason(status, raw or "")
